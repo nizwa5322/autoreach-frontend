@@ -1,0 +1,412 @@
+
+/* =========================================
+   KNOWLEDGE BASE - MAIN PAGE
+========================================= */
+
+.page-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #253746;
+}
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.eyebrow {
+  color: #3478B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 7px;
+}
+
+.page-heading h1 {
+  color: #101D2C;
+  font-size: 27px;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.page-subtitle {
+  color: #718397;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =========================================
+   UPLOAD CARD
+========================================= */
+
+.upload-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 13px;
+  padding: 32px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(16, 29, 44, 0.04);
+  transition: box-shadow 0.2s ease;
+}
+
+.upload-card:hover {
+  box-shadow: 0 7px 20px rgba(16, 29, 44, 0.07);
+}
+
+.upload-symbol {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #EAF2FA;
+  color: #3478B8;
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.upload-card h3 {
+  color: #101D2C;
+  font-size: 18px;
+  margin: 0 0 9px;
+}
+
+.upload-card p {
+  color: #718397;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 550px;
+  margin: 0 0 19px;
+}
+
+.upload-hint {
+  color: #8291A2;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.upload-card .secondary-button {
+  margin-top: 17px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.primary-button,
+.secondary-button,
+.delete-button {
+  border: none;
+  border-radius: 7px;
+  padding: 10px 17px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.primary-button {
+  background: #3478B8;
+  color: #FFFFFF;
+}
+
+.primary-button:hover {
+  background: #28649B;
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  background: #EAF0F5;
+  color: #28649B;
+  border: 1px solid #DCE3E9;
+}
+
+.secondary-button:hover {
+  background: #DCEAF6;
+}
+
+.delete-button {
+  background: #FFF0F0;
+  color: #D65B5B;
+  padding: 7px 12px;
+}
+
+.delete-button:hover {
+  background: #FCE0E0;
+}
+
+/* =========================================
+   CONTENT CARDS
+========================================= */
+
+.content-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(16, 29, 44, 0.04);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.section-heading h3 {
+  color: #101D2C;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.section-heading p {
+  color: #8291A2;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* =========================================
+   ADD TEXT FORM
+========================================= */
+
+.add-text-card {
+  border-top: 3px solid #3478B8;
+}
+
+.add-text-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-text-form label {
+  color: #253746;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 7px;
+}
+
+.add-text-form input,
+.add-text-form select,
+.add-text-form textarea,
+.search-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #DCE3E9;
+  border-radius: 7px;
+  padding: 11px 12px;
+  background: #FFFFFF;
+  color: #253746;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-text-form input:focus,
+.add-text-form select:focus,
+.add-text-form textarea:focus,
+.search-input:focus {
+  border-color: #3478B8;
+  box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.10);
+}
+
+.add-text-form textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}
+
+.add-text-form input::placeholder,
+.add-text-form textarea::placeholder,
+.search-input::placeholder {
+  color: #A0ACB8;
+}
+
+.add-text-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* =========================================
+   DOCUMENT TABLE
+========================================= */
+
+.document-card {
+  overflow: hidden;
+}
+
+.document-heading {
+  flex-wrap: wrap;
+}
+
+.search-input {
+  max-width: 260px;
+  min-width: 190px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.table-wrapper thead {
+  background: #F2F6FA;
+}
+
+.table-wrapper th {
+  color: #718397;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-align: left;
+  padding: 14px 13px;
+  border-bottom: 1px solid #DCE3E9;
+  white-space: nowrap;
+}
+
+.table-wrapper td {
+  color: #526579;
+  font-size: 12px;
+  padding: 15px 13px;
+  border-bottom: 1px solid #EDF1F5;
+  white-space: nowrap;
+}
+
+.table-wrapper tbody tr:hover {
+  background: #F8FAFC;
+}
+
+.table-wrapper td strong {
+  color: #253746;
+  font-weight: 600;
+}
+
+.table-wrapper tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================================
+   DOCUMENT STATUS
+========================================= */
+
+.status-pill {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-pill.indexed {
+  background: #E5F5EE;
+  color: #20865F;
+}
+
+.status-pill.processing {
+  background: #FFF4DE;
+  color: #B98223;
+}
+
+.status-pill.failed {
+  background: #FCE8E8;
+  color: #C34D4D;
+}
+
+/* =========================================
+   EMPTY TABLE MESSAGE
+========================================= */
+
+.empty-cell {
+  text-align: center !important;
+  color: #8291A2 !important;
+  padding: 28px !important;
+}
+
+/* =========================================
+   INFORMATION NOTE
+========================================= */
+
+.info-note {
+  background: #EAF2FA;
+  border: 1px solid #D3E4F3;
+  border-radius: 8px;
+  padding: 13px 16px;
+  color: #526F89;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .page-heading h1 {
+    font-size: 23px;
+  }
+
+  .content-card {
+    padding: 16px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search-input {
+    max-width: 100%;
+  }
+
+  .upload-card {
+    padding: 25px 16px;
+  }
+
+  .add-text-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-content {
+    gap: 16px;
+  }
+
+  .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .upload-card h3 {
+    font-size: 16px;
+  }
+
+  .primary-button,
+  .secondary-button {
+    font-size: 12px;
+  }
+}

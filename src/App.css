@@ -1,0 +1,5377 @@
+/* Define the main AutoReach theme colors and reusable design variables. */
+/* Premium Blue & White AutoReach theme colors. */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Main brand colors */
+  --navy: #101D2C;
+  --navy-light: #1C3045;
+  --teal: #3478B8;
+  --teal-dark: #28649B;
+  --gold: #69A9E8;
+
+  /* Background and text colors */
+  --background: #EAF0F5;
+  --white: #FFFFFF;
+  --text: #253746;
+  --muted: #718397;
+  --border: #DCE3E9;
+
+  /* Status colors */
+  --success: #20A67A;
+  --danger: #D65B5B;
+}
+
+
+/* Apply consistent sizing to every element. */
+* {
+  box-sizing: border-box;
+}
+
+/* Set the overall page font and background. */
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+
+/* Remove default button and input font differences. */
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Main application layout. */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Style the fixed dark sidebar. */
+.sidebar {
+  width: 258px;
+  min-width: 258px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 17px 18px;
+  background: var(--navy);
+  color: #FFFFFF;
+}
+
+/* Align the brand logo and brand name. */
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 9px 31px;
+}
+
+/* Style the brand logo square. */
+.brand-mark {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--teal);
+  color: #FFFFFF;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* Style the AutoReach brand text. */
+.brand-name {
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+/* Highlight the second part of the brand name. */
+.brand-name span {
+  color: #55C2BD;
+}
+
+/* Style the small brand tagline. */
+.brand-name small {
+  display: block;
+  margin-top: 4px;
+  color: #91A1B1;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  font-weight: 600;
+}
+
+/* Style the sidebar section heading. */
+.workspace-label {
+  padding: 0 11px 11px;
+  color: #75879A;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Arrange sidebar links vertically. */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Style each navigation button. */
+.nav-item {
+  min-height: 43px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #AEBBC8;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Add a hover effect to navigation links. */
+.nav-item:hover {
+  background: #1D3347;
+  color: #FFFFFF;
+}
+
+/* Highlight the currently selected navigation item. */
+.nav-item.active {
+  background: #20394B;
+  color: #FFFFFF;
+  box-shadow: inset 3px 0 0 var(--gold);
+}
+
+/* Style the navigation icons. */
+.nav-symbol {
+  width: 18px;
+  color: #A5B6C5;
+  font-size: 17px;
+  text-align: center;
+}
+
+/* Style the notification number in the sidebar. */
+.nav-count {
+  margin-left: auto;
+  padding: 3px 7px;
+  border-radius: 10px;
+  background: #744C3F;
+  color: #FFD9C7;
+  font-size: 10px;
+}
+
+/* Position the AI status section near the bottom. */
+.sidebar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 60px;
+  padding: 15px 8px;
+  border-top: 1px solid #2A3B4B;
+  border-bottom: 1px solid #2A3B4B;
+}
+
+/* Display the green AI online indicator. */
+.agent-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #32C48D;
+  box-shadow: 0 0 9px #32C48D;
+}
+
+/* Style the AI status text. */
+.sidebar-bottom strong,
+.user-profile strong {
+  display: block;
+  font-size: 11px;
+}
+
+/* Style secondary sidebar text. */
+.sidebar-bottom small,
+.user-profile small {
+  display: block;
+  margin-top: 4px;
+  color: #91A1B1;
+  font-size: 9px;
+}
+
+/* Style the online status label. */
+.online-label {
+  margin-left: auto;
+  color: #55C69C;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+/* Align the user profile details. */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 18px 5px 0;
+}
+
+/* Style the user avatar in the sidebar. */
+.user-avatar,
+.top-avatar {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #DCEBEA;
+  color: var(--teal-dark);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* Position the user menu dots. */
+.user-menu {
+  margin-left: auto;
+  color: #9BAAB8;
+  letter-spacing: 2px;
+}
+
+/* Main content area. */
+.main-area {
+  min-width: 0;
+  flex: 1;
+}
+
+/* Style the top navigation bar. */
+.topbar {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Style the breadcrumb navigation. */
+.breadcrumb {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Add spacing around the breadcrumb separator. */
+.breadcrumb span {
+  margin: 0 9px;
+  color: #BCC5CE;
+}
+
+/* Highlight the current page in the breadcrumb. */
+.breadcrumb strong {
+  color: var(--text);
+  font-weight: 650;
+}
+
+/* Align the topbar controls. */
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Style the approval mode indicator. */
+.approval-mode {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #536577;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Add the approval mode green dot. */
+.approval-mode i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+/* Style the global Pause All button. */
+.pause-button {
+  padding: 9px 13px;
+  border: 1px solid #E9C7C2;
+  border-radius: 6px;
+  background: #FFF8F6;
+  color: #B85B4E;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Change the Pause All button when automation is paused. */
+.pause-button.paused {
+  border-color: #B9DFD1;
+  background: #F0FAF5;
+  color: #18835F;
+}
+
+/* Style the small topbar avatar. */
+.top-avatar {
+  width: 30px;
+  height: 30px;
+}
+
+/* Display the pause notification banner. */
+.pause-banner {
+  padding: 12px 35px;
+  background: #FFF3E8;
+  color: #9A5B21;
+  font-size: 12px;
+}
+
+/* Add consistent spacing around page content. */
+.page-content {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 32px 35px 45px;
+}
+
+/* Align the page heading and its optional action. */
+.page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 26px;
+}
+
+/* Style the small uppercase page label. */
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--teal);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+/* Style the main page title. */
+.page-heading h1 {
+  margin: 0;
+  color: #192C3D;
+  font-size: 25px;
+  letter-spacing: -0.8px;
+  font-weight: 750;
+}
+
+/* Style the page subtitle. */
+.page-subtitle {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Style small date and mode labels. */
+.date-chip,
+.mode-chip {
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: hsl(46, 93%, 41%);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Arrange the dashboard statistic cards. */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+/* Style individual dashboard statistic cards. */
+.stat-card {
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--white);
+  box-shadow: 0 3px 12px rgba(22, 42, 58, 0.025);
+}
+
+/* Align the statistic label and icon. */
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #718195;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Style the statistic icon. */
+.stat-icon {
+  color: var(--teal);
+  font-size: 19px;
+}
+
+/* Style the main statistic number. */
+.stat-card h2 {
+  margin: 15px 0 8px;
+  color: #1C3042;
+  font-size: 27px;
+  letter-spacing: -0.8px;
+}
+
+/* Style the positive statistic comparison. */
+.stat-positive {
+  margin: 0;
+  color: var(--success);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* Style the comparison's secondary text. */
+.stat-positive span {
+  color: #96A2AE;
+  font-weight: 400;
+}
+
+/* Style the pending approval message. */
+.stat-warning {
+  margin: 0;
+  color: #C58A38;
+  font-size: 9px;
+}
+
+/* Create the two-column dashboard section. */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 16px;
+  margin-bottom: 17px;
+}
+
+/* Style reusable white content cards. */
+.content-card {
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--white);
+  box-shadow: 0 3px 12px rgba(22, 42, 58, 0.025);
+}
+
+/* Align reusable section headings. */
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Style content card headings. */
+.section-heading h3,
+.form-section-heading h3,
+.preview-heading h3 {
+  margin: 0;
+  color: #24384B;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Style section descriptions. */
+.section-heading p,
+.form-section-heading p,
+.preview-heading p {
+  margin: 6px 0 0;
+  color: #8A98A7;
+  font-size: 10px;
+}
+
+/* Style the small period label. */
+.small-label {
+  color: #8795A4;
+  font-size: 9px;
+}
+
+/* Space each pipeline row. */
+.pipeline-row {
+  margin: 19px 0;
+}
+
+/* Align pipeline labels and numbers. */
+.pipeline-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  color: #627286;
+  font-size: 10px;
+}
+
+/* Style pipeline numbers. */
+.pipeline-label strong {
+  color: #263B4D;
+  font-size: 10px;
+}
+
+/* Create the background of each pipeline progress bar. */
+.progress-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #EDF1F4;
+}
+
+/* Style the filled part of the pipeline bar. */
+.progress-fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* Set the first pipeline bar color. */
+.pipeline-one {
+  background: #087E83;
+}
+
+/* Set the second pipeline bar color. */
+.pipeline-two {
+  background: #399D9C;
+}
+
+/* Set the third pipeline bar color. */
+.pipeline-three {
+  background: #78B8AE;
+}
+
+/* Set the fourth pipeline bar color. */
+.pipeline-four {
+  background: #D6B779;
+}
+
+/* Style the lead score summary rows. */
+.score-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #EEF1F4;
+  color: #647589;
+  font-size: 10px;
+}
+
+/* Align score labels with their colored dots. */
+.score-item span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Style the score numbers. */
+.score-item strong {
+  color: #263B4D;
+}
+
+/* Style the score percentages. */
+.score-item small {
+  margin-left: 7px;
+  color: #96A2AE;
+  font-weight: 400;
+}
+
+/* Create circular score category indicators. */
+.score-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+/* Set the high score indicator color. */
+.high-dot {
+  background: #1FA77A;
+}
+
+/* Set the medium score indicator color. */
+.medium-dot {
+  background: #D5A64D;
+}
+
+/* Set the low score indicator color. */
+.low-dot {
+  background: #D87575;
+}
+
+/* Style the total qualified leads summary. */
+.score-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding-top: 17px;
+}
+
+/* Style the total qualified number. */
+.score-summary strong {
+  color: #1C3042;
+  font-size: 24px;
+}
+/* Style the total qualified description. */
+.score-summary span {
+  color: #8795A4;
+  font-size: 9px;
+}
+
+/* Style the recent leads table card. */
+.table-card {
+  margin-bottom: 17px;
+}
+
+/* Create a horizontal scroll area for wide tables. */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Make tables fill the available width. */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Style table header cells. */
+th {
+  padding: 12px 10px;
+  background: #F7F9FA;
+  color: #8795A4;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
+/* Style regular table cells. */
+td {
+  padding: 14px 10px;
+  border-bottom: 1px solid #EDF1F4;
+  color: #647589;
+  font-size: 10px;
+}
+
+/* Style bold text inside table cells. */
+td strong {
+  color: #304357;
+  font-weight: 650;
+}
+
+/* Remove the border from the last table row. */
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Style the lead score pills. */
+.score-pill {
+  display: inline-block;
+  min-width: 30px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* Set the high score pill style. */
+.score-pill.high {
+  background: #E5F6EF;
+  color: #18865F;
+}
+
+/* Set the medium score pill style. */
+.score-pill.medium {
+  background: #FFF4DF;
+  color: #B77C24;
+}
+
+/* Style the different status labels. */
+.status-pill {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 650;
+}
+
+/* Style qualified status. */
+.status-pill.qualified,
+.status-pill.indexed {
+  background: #E6F6EF;
+  color: #18865F;
+}
+
+/* Style researching and processing status. */
+.status-pill.researching,
+.status-pill.processing {
+  background: #FFF4DF;
+  color: #B77C24;
+}
+
+/* Style new and uploaded status. */
+.status-pill.new-status,
+.status-pill.uploaded {
+  background: #EAF1FA;
+  color: #5278A7;
+}
+
+/* Style the table's view all link. */
+.text-button {
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: var(--teal);
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Style the Knowledge Base upload panel. */
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 34px 20px;
+  border: 1px dashed #A8C8C8;
+  border-radius: 10px;
+  background: #F8FCFC;
+  text-align: center;
+}
+
+/* Style the upload icon container. */
+.upload-symbol {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 13px;
+  border-radius: 12px;
+  background: #E3F3F1;
+  color: var(--teal);
+  font-size: 25px;
+}
+
+/* Style the upload heading. */
+.upload-card h3 {
+  margin: 0;
+  color: #24384B;
+  font-size: 14px;
+}
+
+/* Style the upload description. */
+.upload-card p {
+  max-width: 490px;
+  margin: 8px 0 18px;
+  color: #8291A2;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Style the primary action button. */
+.primary-button {
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--teal);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Darken primary buttons on hover. */
+.primary-button:hover {
+  background: var(--teal-dark);
+  transform: translateY(-1px);
+}
+
+/* Style the supported file format hint. */
+.upload-hint {
+  margin-top: 12px;
+  color: #96A2AE;
+  font-size: 9px;
+}
+
+/* Style the Knowledge Base document card. */
+.document-card {
+  margin-top: 18px;
+}
+
+/* Align document search with the section heading. */
+.document-heading {
+  flex-wrap: wrap;
+}
+
+/* Style the document search field. */
+.search-input {
+  width: 205px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+  color: var(--text);
+  font-size: 10px;
+}
+
+/* Highlight the search field when focused. */
+.search-input:focus,
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(8, 126, 131, 0.08);
+}
+
+/* Style the document remove button. */
+.delete-button {
+  padding: 6px 9px;
+  border: 1px solid #F0D9D6;
+  border-radius: 5px;
+  background: #FFF9F8;
+  color: #C25C53;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+/* Style the empty search result message. */
+.empty-cell {
+  padding: 25px;
+  color: #8997A5;
+  text-align: center;
+}
+
+/* Style the Knowledge Base information note. */
+.info-note {
+  margin: 15px 0 0;
+  color: #8795A4;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Style the introductory ICP information panel. */
+.icp-intro {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 19px;
+  padding: 17px 19px;
+  border: 1px solid #DCEBEA;
+  border-radius: 9px;
+  background: #F7FBFB;
+}
+
+/* Style the ICP introduction icon. */
+.icp-intro-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #E2F1EF;
+  color: var(--teal);
+  font-size: 23px;
+}
+
+/* Style the ICP introduction heading. */
+.icp-intro h3 {
+  margin: 0;
+  color: #284052;
+  font-size: 12px;
+}
+
+/* Style the ICP introduction description. */
+.icp-intro p {
+  margin: 5px 0 0;
+  color: #7E8E9D;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Create the main ICP form and preview columns. */
+.icp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.85fr);
+  align-items: start;
+  gap: 18px;
+}
+
+/* Style the main ICP form card. */
+.icp-form {
+  padding: 25px;
+}
+
+/* Align the numbered form section heading. */
+.form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Style the numbered form step circle. */
+.form-step {
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #E7F3F2;
+  color: var(--teal);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* Create a two-column layout for related form fields. */
+.form-two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+/* Add consistent spacing to form fields. */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+/* Make selected form fields span the full width. */
+.full-field {
+  width: 100%;
+}
+
+/* Style form field labels. */
+.form-field label {
+  color: #405469;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Style form text inputs and dropdowns. */
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #DFE6EB;
+  border-radius: 6px;
+  outline: none;
+  background: #FFFFFF;
+  color: #35495D;
+  font-size: 10px;
+  transition: 0.2s ease;
+}
+
+/* Set a consistent height for single-line fields. */
+.form-field input,
+.form-field select {
+  height: 39px;
+}
+
+/* Allow users to resize text areas vertically. */
+.form-field textarea {
+  min-height: 75px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+/* Style the small helper text below form fields. */
+.field-hint {
+  color: #94A0AC;
+  font-size: 9px;
+}
+
+/* Separate major ICP form sections. */
+.form-divider {
+  height: 1px;
+  margin: 8px 0 23px;
+  background: #EDF1F4;
+}
+
+/* Align the form action buttons. */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 18px;
+  border-top: 1px solid #EDF1F4;
+}
+
+/* Style the secondary form button. */
+.secondary-button {
+  padding: 10px 15px;
+  border: 1px solid #DDE5EA;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: #647589;
+  font-size: 10px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+/* Arrange the ICP preview and tip cards vertically. */
+.icp-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Style the ICP preview card. */
+.preview-card {
+  padding: 19px;
+}
+
+/* Align the preview card icon and heading. */
+.preview-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #EDF1F4;
+}
+
+/* Style the preview icon container. */
+.preview-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #E7F3F2;
+  color: var(--teal);
+  font-size: 17px;
+}
+
+/* Style the profile name in the preview. */
+.preview-card h4 {
+  margin: 17px 0 9px;
+  color: #263C4F;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Style the profile category label. */
+.preview-tag {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: #E8F4F2;
+  color: #087E83;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+/* Align each preview detail label and value. */
+.preview-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 0;
+  border-bottom: 1px solid #EEF1F4;
+}
+
+/* Style the preview detail labels. */
+.preview-detail span {
+  color: #8997A5;
+  font-size: 9px;
+}
+
+/* Style the preview detail values. */
+.preview-detail strong {
+  color: #3A4F63;
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Style the profile save status area. */
+.preview-save-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+  color: #8A98A7;
+  font-size: 9px;
+}
+
+/* Style the unsaved status indicator. */
+.save-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #D7A44D;
+}
+
+/* Change the indicator when the profile is saved. */
+.save-indicator.saved {
+  background: #20A67A;
+}
+
+/* Style the helpful ICP tip card. */
+.tip-card {
+  padding: 18px;
+  border: 1px solid #E9E3D4;
+  border-radius: 9px;
+  background: #FFFCF5;
+}
+
+/* Style the tip icon. */
+.tip-icon {
+  color: #BE9651;
+  font-size: 18px;
+}
+
+/* Style the tip heading. */
+.tip-card h3 {
+  margin: 9px 0 7px;
+  color: #5B4B32;
+  font-size: 12px;
+}
+
+/* Style the tip description. */
+.tip-card p {
+  margin: 0;
+  color: #8D7D64;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Center the placeholder module content. */
+.placeholder-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+}
+
+/* Style the placeholder icon. */
+.placeholder-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  background: #E7F3F2;
+  color: var(--teal);
+  font-size: 25px;
+}
+
+/* Style the placeholder module heading. */
+.placeholder-card h2 {
+  margin: 0;
+  color: #263C4F;
+  font-size: 18px;
+}
+
+/* Style the placeholder module description. */
+.placeholder-card p {
+  color: #8795A4;
+  font-size: 11px;
+}
+
+/* Adjust the dashboard layout for medium screens. */
+@media (max-width: 1100px) {
+  .sidebar {
+    width: 225px;
+    min-width: 225px;
+  }
+
+  .page-content {
+    padding-right: 22px;
+    padding-left: 22px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .icp-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(230px, 0.8fr);
+  }
+}
+
+/* Adjust the layout for tablets and smaller screens. */
+@media (max-width: 800px) {
+  .sidebar {
+    width: 190px;
+    min-width: 190px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .topbar {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .dashboard-grid,
+  .icp-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .icp-side-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+/* Adjust the layout for mobile devices. */
+@media (max-width: 600px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 14px;
+  }
+
+  .brand-area {
+    padding-bottom: 15px;
+  }
+
+  .workspace-label,
+  .sidebar-bottom,
+  .user-profile {
+    display: none;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+
+  .nav-item {
+    width: auto;
+    min-width: max-content;
+    min-height: 36px;
+    padding: 0 10px;
+    font-size: 10px;
+  }
+
+  .nav-symbol {
+    font-size: 14px;
+  }
+
+  .topbar {
+    height: 58px;
+    padding: 0 14px;
+  }
+
+  .topbar-actions {
+    gap: 9px;
+  }
+
+  .approval-mode {
+    display: none;
+  }
+
+  .page-content {
+    padding: 22px 14px 35px;
+  }
+
+  .page-heading h1 {
+    font-size: 21px;
+  }
+
+  .stats-grid {
+    gap: 9px;
+  }
+
+  .stat-card {
+    padding: 13px;
+  }
+
+  .stat-card h2 {
+    font-size: 22px;
+  }
+
+  .content-card {
+    padding: 15px;
+  }
+
+  .form-two-columns,
+  .icp-side-column {
+    grid-template-columns: 1fr;
+  }
+
+  .icp-form {
+    padding: 17px;
+  }
+
+  .form-actions {
+    flex-wrap: wrap;
+  }
+
+  .form-actions button {
+    flex: 1;
+  }
+
+  .document-heading {
+    align-items: flex-start;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .icp-intro {
+    align-items: flex-start;
+    padding: 14px;
+  }
+}
+
+/* Style the main Find Leads action button. */
+.discover-main-button {
+  min-width: 125px;
+}
+
+/* Create the Lead Discovery introduction banner. */
+.discovery-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  border: 1px solid #DCEBEA;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #F4FBFA, #FFFFFF);
+}
+
+/* Style the discovery banner icon. */
+.discovery-banner-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #E1F1EF;
+  color: var(--teal);
+  font-size: 27px;
+}
+
+/* Allow the banner text to use available space. */
+.discovery-banner-copy {
+  flex: 1;
+}
+
+/* Style the banner heading. */
+.discovery-banner-copy h3 {
+  margin: 0;
+  color: #263C4F;
+  font-size: 13px;
+}
+
+/* Style the banner description. */
+.discovery-banner-copy p {
+  margin: 6px 0 0;
+  color: #8291A2;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Align the sample lead counter. */
+.discovery-banner-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 15px;
+  border-left: 1px solid #DCEBEA;
+}
+
+/* Style the lead counter number. */
+.discovery-banner-count strong {
+  color: var(--teal);
+  font-size: 23px;
+}
+
+/* Style the lead counter label. */
+.discovery-banner-count span {
+  margin-top: 3px;
+  color: #8291A2;
+  font-size: 9px;
+}
+
+/* Style the targeting criteria card. */
+.icp-criteria-card {
+  margin-bottom: 17px;
+}
+
+/* Arrange the ICP criteria into responsive chips. */
+.criteria-chips {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Style each individual criteria chip. */
+.criteria-chips > span {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #E8EEF0;
+  border-radius: 7px;
+  background: #FAFCFC;
+  color: #405469;
+  font-size: 10px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+/* Style the small criteria labels. */
+.criteria-chips small {
+  color: #8A98A7;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
+/* Arrange the four discovery statistic cards. */
+.discovery-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+/* Style each discovery statistic card. */
+.discovery-stat-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+/* Style the discovery statistic label. */
+.discovery-stat-card > span {
+  color: #7E8D9C;
+  font-size: 10px;
+}
+
+/* Style the discovery statistic number. */
+.discovery-stat-card strong {
+  margin: 9px 0 5px;
+  color: #24384B;
+  font-size: 24px;
+}
+
+/* Style the discovery statistic helper text. */
+.discovery-stat-card small {
+  color: #99A5B0;
+  font-size: 9px;
+}
+
+/* Style the discovery feedback message. */
+.discovery-message {
+  margin-bottom: 16px;
+  padding: 12px 15px;
+  border: 1px solid #CDE8DD;
+  border-radius: 6px;
+  background: #F0FAF5;
+  color: #287A5D;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Style the discovered leads results card. */
+.discovery-results {
+  margin-bottom: 16px;
+}
+
+/* Style the number of displayed results. */
+.results-count {
+  padding: 6px 9px;
+  border-radius: 5px;
+  background: #EAF4F3;
+  color: var(--teal);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* Arrange the lead search and filter controls. */
+.lead-filters {
+  display: grid;
+  grid-template-columns: minmax(190px, 1.8fr) repeat(3, minmax(115px, 1fr));
+  gap: 9px;
+  margin-bottom: 17px;
+}
+
+/* Style the lead search input. */
+.lead-search {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Style the lead filter dropdowns. */
+.lead-filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+  background: #FFFFFF;
+  color: #526579;
+  font-size: 10px;
+}
+
+/* Highlight a filter when it is selected. */
+.lead-filters select:focus {
+  border-color: var(--teal);
+}
+
+/* Allow company and contact information to appear on separate lines. */
+.lead-table td:first-child {
+  min-width: 190px;
+  white-space: normal;
+}
+
+/* Style the contact person's secondary information. */
+.contact-subtext {
+  display: block;
+  margin-top: 5px;
+  color: #91A0AE;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+/* Style low lead score labels. */
+.score-pill.low-score {
+  background: #FCECEC;
+  color: #C65D5D;
+}
+
+/* Improve the lead table spacing. */
+.lead-table th,
+.lead-table td {
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+/* Add a subtle hover effect to lead rows. */
+.lead-table tbody tr:hover {
+  background: #FAFCFC;
+}
+
+/* Adjust discovery statistics for medium screens. */
+@media (max-width: 1100px) {
+  .criteria-chips {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lead-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adjust the discovery layout for smaller screens. */
+@media (max-width: 600px) {
+  .discovery-banner {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .discovery-banner-count {
+    margin-left: 60px;
+    padding-left: 0;
+    border-left: 0;
+    align-items: flex-start;
+  }
+
+  .discovery-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .discovery-stat-card {
+    padding: 12px;
+  }
+
+  .criteria-chips {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lead-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .discover-main-button {
+    min-width: 0;
+    padding: 10px;
+  }
+}
+
+/* Keep Lead Discovery search bar above overlapping elements */
+.lead-filters {
+  position: relative;
+  z-index: 10;
+}
+
+/* Make the search field receive mouse clicks */
+.lead-search {
+  position: relative;
+  z-index: 11;
+  pointer-events: auto;
+  cursor: text;
+}
+
+/* Keep the search input enabled and interactive */
+.lead-search:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}
+
+/* Style the Lead Qualification filter area. */
+.qualification-filters {
+  grid-template-columns: minmax(220px, 2fr) minmax(160px, 1fr);
+}
+
+/* Align the ICP match percentage and progress bar. */
+.qualification-match {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 105px;
+}
+
+/* Create the background track for the qualification score. */
+.qualification-progress {
+  width: 65px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #E9EFF1;
+}
+
+/* Display the filled qualification score. */
+.qualification-progress div {
+  height: 100%;
+  border-radius: 10px;
+  background: var(--teal);
+}
+
+/* Style the qualification percentage. */
+.qualification-match strong {
+  color: #405469;
+  font-size: 9px;
+}
+
+/* Style the qualification details card. */
+.qualification-detail-card {
+  margin-top: 18px;
+}
+
+/* Create a responsive grid for lead details. */
+.qualification-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Style the company information area. */
+.qualification-company {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 15px;
+  border: 1px solid #E6EEEE;
+  border-radius: 8px;
+  background: #F8FBFB;
+}
+
+/* Style the company name in qualification details. */
+.qualification-company h3 {
+  margin: 10px 0 4px;
+  color: #263C4F;
+  font-size: 15px;
+}
+
+/* Style the contact person name. */
+.qualification-company p {
+  margin: 0;
+  color: #526579;
+  font-size: 11px;
+}
+
+/* Style the contact person's job title. */
+.qualification-company small {
+  margin-top: 5px;
+  color: #8997A5;
+  font-size: 10px;
+}
+
+/* Style each individual lead detail. */
+.qualification-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px;
+  border: 1px solid #E8EEF0;
+  border-radius: 7px;
+  background: #FFFFFF;
+}
+
+/* Style qualification detail labels. */
+.qualification-detail-item span {
+  color: #8997A5;
+  font-size: 9px;
+}
+
+/* Style qualification detail values. */
+.qualification-detail-item strong {
+  color: #35495D;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+/* Separate the qualification reasons section. */
+.qualification-reasons {
+  margin-top: 20px;
+  padding: 17px;
+  border: 1px solid #E6EEEE;
+  border-radius: 8px;
+  background: #FBFCFC;
+}
+
+/* Style the qualification reasons heading. */
+.qualification-reasons h3 {
+  margin: 0 0 13px;
+  color: #263C4F;
+  font-size: 12px;
+}
+
+/* Remove default list spacing. */
+.qualification-reasons ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Align each qualification reason. */
+.qualification-reasons li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #647589;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+/* Style the check icon beside each reason. */
+.qualification-reasons li span {
+  color: var(--success);
+  font-weight: 800;
+}
+
+/* Align the qualification detail action buttons. */
+.qualification-detail-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 17px;
+  padding-top: 16px;
+  border-top: 1px solid #EDF1F4;
+}
+
+/* Keep the View Details action readable. */
+.qualification-view-button {
+  white-space: nowrap;
+}
+
+/* Improve the qualification table layout. */
+.qualification-table {
+  min-width: 650px;
+}
+
+/* Adjust qualification layout for smaller screens. */
+@media (max-width: 800px) {
+  .qualification-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .qualification-company {
+    grid-column: span 2;
+  }
+}
+
+/* Adjust qualification layout for mobile screens. */
+@media (max-width: 600px) {
+  .qualification-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .qualification-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qualification-company {
+    grid-column: span 1;
+  }
+
+  .qualification-detail-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* ==========================================
+   AUTOREACH FINAL LAYOUT AND FONT IMPROVEMENTS
+   ========================================== */
+
+
+/* ------------------------------------------
+   1. FIXED APPLICATION LAYOUT
+   ------------------------------------------ */
+
+/* Keep the complete application within the screen height. */
+.app-shell {
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Keep the sidebar fixed while the workspace scrolls. */
+.sidebar {
+  height: 100vh;
+  min-height: 0;
+  flex: 0 0 258px;
+  overflow-y: auto;
+}
+
+/* Arrange the main workspace vertically. */
+.main-area {
+  height: 100vh;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Keep the top navigation visible. */
+.topbar {
+  flex: 0 0 70px;
+}
+
+/* Prevent the pause message from shrinking. */
+.pause-banner {
+  flex-shrink: 0;
+}
+
+/* Allow only the selected module content to scroll. */
+.page-content {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+
+/* ------------------------------------------
+   2. IMPROVE DESKTOP FONT SIZES
+   ------------------------------------------ */
+
+/* Make the main page heading more prominent. */
+.page-heading h1 {
+  font-size: 28px;
+}
+
+/* Improve the page description readability. */
+.page-subtitle {
+  font-size: 13px;
+}
+
+/* Improve small page labels. */
+.eyebrow {
+  font-size: 11px;
+}
+
+/* Make section headings easier to read. */
+.section-heading h3,
+.form-section-heading h3,
+.preview-heading h3 {
+  font-size: 15px;
+}
+
+/* Improve section descriptions. */
+.section-heading p,
+.form-section-heading p,
+.preview-heading p {
+  font-size: 12px;
+}
+
+/* Improve dashboard statistic labels. */
+.stat-top {
+  font-size: 12px;
+}
+
+/* Make dashboard statistic numbers clear. */
+.stat-card h2 {
+  font-size: 29px;
+}
+
+/* Improve statistic supporting text. */
+.stat-positive,
+.stat-warning {
+  font-size: 11px;
+}
+
+/* Improve table headings and table content. */
+th {
+  font-size: 11px;
+}
+
+td {
+  font-size: 12px;
+}
+
+/* Improve status and score labels. */
+.status-pill,
+.score-pill {
+  font-size: 11px;
+}
+
+/* Improve form labels and inputs. */
+.form-field label {
+  font-size: 12px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  font-size: 12px;
+}
+
+/* Improve buttons and search fields. */
+.primary-button,
+.secondary-button,
+.pause-button,
+.text-button,
+.search-input,
+.lead-filters select {
+  font-size: 12px;
+}
+
+/* Improve sidebar navigation text. */
+.nav-item {
+  font-size: 14px;
+}
+
+/* Improve sidebar secondary information. */
+.sidebar-bottom strong,
+.user-profile strong {
+  font-size: 12px;
+}
+
+.sidebar-bottom small,
+.user-profile small {
+  font-size: 11px;
+}
+
+/* Improve breadcrumb and topbar text. */
+.breadcrumb {
+  font-size: 12px;
+}
+
+.approval-mode {
+  font-size: 12px;
+}
+
+/* Improve discovery and qualification descriptions. */
+.discovery-banner-copy h3 {
+  font-size: 15px;
+}
+
+.discovery-banner-copy p,
+.discovery-message {
+  font-size: 12px;
+}
+
+.discovery-stat-card > span {
+  font-size: 12px;
+}
+
+.discovery-stat-card strong {
+  font-size: 26px;
+}
+
+/* Improve ICP preview and detail information. */
+.preview-card h4 {
+  font-size: 15px;
+}
+
+.preview-detail span {
+  font-size: 11px;
+}
+
+.preview-detail strong {
+  font-size: 12px;
+}
+
+/* Improve qualification detail readability. */
+.qualification-company h3 {
+  font-size: 16px;
+}
+
+.qualification-detail-item span {
+  font-size: 11px;
+}
+
+.qualification-detail-item strong {
+  font-size: 12px;
+}
+
+.qualification-reasons li {
+  font-size: 12px;
+}
+
+
+/* ------------------------------------------
+   3. TABLET LAYOUT
+   ------------------------------------------ */
+
+@media (max-width: 800px) {
+
+  /* Keep the sidebar and workspace within the screen. */
+  .sidebar {
+    flex-basis: 190px;
+  }
+
+  /* Keep the main page scrollable independently. */
+  .main-area {
+    min-width: 0;
+  }
+
+  .page-heading h1 {
+    font-size: 25px;
+  }
+
+  .page-subtitle {
+    font-size: 12px;
+  }
+}
+
+
+/* ------------------------------------------
+   4. MOBILE LAYOUT
+   ------------------------------------------ */
+
+@media (max-width: 600px) {
+
+  /* Keep the mobile application within the screen. */
+  .app-shell {
+    height: 100vh;
+    min-height: 0;
+    flex-direction: column;
+  }
+
+  /* Keep the horizontal navigation at the top. */
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: auto;
+    max-height: none;
+    flex: 0 0 auto;
+    overflow: visible;
+  }
+
+  /* Give the workspace the remaining screen height. */
+  .main-area {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  /* Keep the mobile topbar visible. */
+  .topbar {
+    height: 58px;
+    min-height: 58px;
+    flex: 0 0 58px;
+  }
+
+  /* Let only the mobile page content scroll. */
+  .page-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 22px 14px 35px;
+  }
+
+  /* Improve mobile page heading size. */
+  .page-heading h1 {
+    font-size: 23px;
+  }
+
+  /* Improve mobile body text readability. */
+  .page-subtitle {
+    font-size: 12px;
+  }
+
+  /* Keep navigation labels readable on mobile. */
+  .nav-item {
+    font-size: 12px;
+  }
+
+  /* Improve mobile table text. */
+  th {
+    font-size: 10px;
+  }
+
+  td {
+    font-size: 11px;
+  }
+}
+/* ==========================================
+   CONSISTENT SECTION HEADING SIZES
+   ========================================== */
+
+/* Keep section headings consistent across modules. */
+.section-heading,
+.section-title,
+.card-title {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* Keep headings inside cards slightly smaller. */
+.card h3,
+.stat-card h3,
+.upload-card h3,
+.preview-card h3 {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Keep smaller subsection headings readable. */
+.page-content h4 {
+  font-size: 14px;
+  line-height: 1.4;
+}
+/* Allow Settings and Activity Log pages to scroll properly. */
+.main-area > .page-content {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.main-area .page-content > * {
+  max-width: 100%;
+}
+/* Create blank space between the last navigation item and AI Agents. */
+.sidebar-nav {
+  margin-bottom: 25px !important;
+}
+/* Allow Settings and Activity Log modules to scroll vertically. */
+.settings-activity-scroll {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   DASHBOARD CLICKABLE CARDS AND DETAIL POPUP
+   ========================================== */
+
+/* Make dashboard statistic cards clickable. */
+.dashboard-stat-card {
+  width: 100%;
+  font-family: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Add a subtle hover effect to dashboard cards. */
+.dashboard-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(16, 29, 44, 0.09);
+}
+
+/* Show a clear keyboard focus indicator. */
+.dashboard-stat-card:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+/* Cover the screen with a semi-transparent popup background. */
+.dashboard-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(16, 29, 44, 0.58);
+}
+
+/* Create the main popup container. */
+.dashboard-modal {
+  width: 100%;
+  max-width: 900px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #E5EBEF;
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 18px 55px rgba(16, 29, 44, 0.2);
+}
+
+/* Arrange the popup heading and close button. */
+.dashboard-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 23px 25px;
+  border-bottom: 1px solid #E9EEF1;
+}
+
+/* Style the popup heading. */
+.dashboard-modal-header h2 {
+  margin: 5px 0 7px;
+  color: #243447;
+  font-size: 20px;
+}
+
+/* Style the popup description. */
+.dashboard-modal-header p:not(.eyebrow) {
+  margin: 0;
+  color: #8291A2;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Style the popup close button. */
+.dashboard-modal-close {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border: 1px solid #E5EBEF;
+  border-radius: 7px;
+  background: #F8FAFB;
+  color: #526579;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Highlight the close button on hover. */
+.dashboard-modal-close:hover {
+  background: #EAF4F3;
+  color: var(--teal);
+}
+
+/* Allow the popup content to scroll independently. */
+.dashboard-modal-body {
+  min-height: 100px;
+  padding: 20px 25px;
+  overflow: auto;
+}
+
+/* Allow wide detail tables to scroll horizontally. */
+.dashboard-modal-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Style the popup detail table. */
+.dashboard-modal-table {
+  width: 100%;
+  min-width: 550px;
+  border-collapse: collapse;
+}
+
+/* Style popup table headings. */
+.dashboard-modal-table th {
+  padding: 12px 14px;
+  border-bottom: 1px solid #E8EEF0;
+  background: #F7FAFA;
+  color: #647589;
+  font-size: 10px;
+  font-weight: 750;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* Style popup table records. */
+.dashboard-modal-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #EDF1F4;
+  color: #405469;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Add a subtle hover effect to popup table rows. */
+.dashboard-modal-table tbody tr:hover {
+  background: #F8FBFB;
+}
+
+/* Center the message when no records exist. */
+.dashboard-modal-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 190px;
+  text-align: center;
+}
+
+/* Style the empty-state icon. */
+.dashboard-modal-empty > span {
+  color: var(--teal);
+  font-size: 30px;
+}
+
+/* Style the empty-state heading. */
+.dashboard-modal-empty h3 {
+  margin: 10px 0 5px;
+  color: #263C4F;
+  font-size: 15px;
+}
+
+/* Style the empty-state description. */
+.dashboard-modal-empty p {
+  margin: 0;
+  color: #8291A2;
+  font-size: 12px;
+}
+
+/* Align the popup footer and close action. */
+.dashboard-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px 25px;
+  border-top: 1px solid #E9EEF1;
+  background: #FBFCFC;
+}
+
+/* Adjust the popup for mobile devices. */
+@media (max-width: 600px) {
+  .dashboard-modal-overlay {
+    align-items: center;
+    padding: 12px;
+  }
+
+  .dashboard-modal {
+    max-height: 88vh;
+    border-radius: 9px;
+  }
+
+  .dashboard-modal-header {
+    padding: 17px;
+  }
+
+  .dashboard-modal-header h2 {
+    font-size: 17px;
+  }
+
+  .dashboard-modal-body {
+    padding: 14px;
+  }
+
+  .dashboard-modal-footer {
+    padding: 13px 17px;
+  }
+}
+
+/* Style the Add Text button. */
+.secondary-button {
+  background: #ffffff;
+  color: var(--teal);
+  border: 1px solid var(--teal);
+  border-radius: 7px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Add spacing above the text entry form. */
+.add-text-card {
+  margin-top: 20px;
+}
+
+/* Arrange the text form fields vertically. */
+.add-text-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+/* Style text form labels. */
+.add-text-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Style text form inputs and dropdowns. */
+.add-text-form input,
+.add-text-form select,
+.add-text-form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #dce3e9;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--text);
+  background: #ffffff;
+}
+
+/* Allow users to resize the text area vertically. */
+.add-text-form textarea {
+  resize: vertical;
+}
+
+/* Arrange Save and Cancel buttons. */
+.add-text-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+/* Make lead table rows clickable. */
+.clickable-lead-row {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Highlight a row when the user hovers over it. */
+.clickable-lead-row:hover {
+  background: #F0F7F7;
+}
+
+/* Show keyboard focus clearly. */
+.clickable-lead-row:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
+}
+
+/* Dark transparent background behind the popup. */
+.lead-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(16, 29, 44, 0.58);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+/* Main popup container. */
+.lead-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #FFFFFF;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+  animation: leadModalAppear 0.2s ease;
+}
+
+/* Popup entrance animation. */
+@keyframes leadModalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Popup heading layout. */
+.lead-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #E8EDF1;
+}
+
+.lead-modal-header h2 {
+  color: var(--navy);
+  font-size: 22px;
+  margin: 6px 0;
+}
+
+.lead-modal-header p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Close popup icon button. */
+.lead-modal-close {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: #F1F4F6;
+  color: var(--text);
+  font-size: 25px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lead-modal-close:hover {
+  background: #E5ECEF;
+}
+
+/* Arrange lead details in two columns. */
+.lead-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 24px 0;
+}
+
+/* Individual lead information item. */
+.lead-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px;
+  background: #F5F8F9;
+  border: 1px solid #E9EFF1;
+  border-radius: 9px;
+  min-width: 0;
+}
+
+.lead-detail-item > span {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.lead-detail-item strong {
+  color: var(--text);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Popup footer. */
+.lead-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 18px;
+  border-top: 1px solid #E8EDF1;
+}
+
+/* Responsive popup for mobile screens. */
+@media (max-width: 600px) {
+  .lead-modal {
+    padding: 20px;
+  }
+
+  .lead-details-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .lead-modal-header h2 {
+    font-size: 19px;
+  }
+}
+
+/* Style the qualification explanation and evidence sections. */
+.qualification-popup-section {
+  margin-top: 20px;
+  padding: 16px;
+  background: #F5F8F9;
+  border: 1px solid #E9EFF1;
+  border-radius: 9px;
+}
+
+.qualification-popup-section h3 {
+  color: var(--navy);
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.qualification-popup-section ul {
+  padding-left: 22px;
+  margin: 0;
+  line-height: 1.9;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.qualification-popup-section p {
+  margin: 0;
+}
+
+/* Set a suitable width for the email preview popup. */
+.approval-email-modal {
+  max-width: 720px;
+}
+
+/* Space between recipient, subject and message sections. */
+.approval-email-fields {
+  display: grid;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Style individual email information sections. */
+.approval-email-field {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+/* Style subject and message input fields. */
+.approval-email-field input,
+.approval-email-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: #FFFFFF;
+}
+
+/* Allow the email message to be resized vertically. */
+.approval-email-field textarea {
+  line-height: 1.8;
+  resize: vertical;
+}
+
+/* Display the email body in preview mode. */
+.approval-email-body {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+  color: var(--text);
+  font-size: 14px;
+}
+
+/* Position the approval status above the email details. */
+.approval-popup-status {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+/* Keep action buttons properly spaced. */
+.approval-action-buttons {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Main conversation inbox. */
+.conversation-inbox {
+  padding: 22px;
+}
+
+/* Arrange conversation cards vertically. */
+.conversation-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+/* Individual conversation card. */
+.conversation-card {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #E5EBF0;
+  border-radius: 10px;
+  background: #FFFFFF;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.conversation-card:hover {
+  background: #F0F7F7;
+  border-color: var(--teal);
+}
+
+/* Card heading and status. */
+.conversation-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.conversation-card-top strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+/* Company name. */
+.conversation-company {
+  margin: 12px 0 5px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Email subject. */
+.conversation-subject {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Conversation date. */
+.conversation-date {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Conversation popup width. */
+.conversation-modal {
+  max-width: 760px;
+}
+
+/* Contact information inside popup. */
+.conversation-contact-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.conversation-contact-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 13px;
+  background: #F5F8F9;
+  border: 1px solid #E9EFF1;
+  border-radius: 9px;
+}
+
+.conversation-contact-details span {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.conversation-contact-details strong {
+  color: var(--text);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* Subject section. */
+.conversation-subject-box {
+  margin-top: 18px;
+  padding: 16px;
+  background: #F3F6F8;
+  border-radius: 9px;
+  text-align: center;
+}
+
+.conversation-subject-box strong {
+  display: block;
+  margin-top: 8px;
+  color: var(--navy);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Message history section. */
+.conversation-history {
+  margin-top: 22px;
+}
+
+.conversation-history h3 {
+  margin: 0 0 15px;
+  color: var(--navy);
+  font-size: 17px;
+}
+
+/* Individual message card. */
+.conversation-message {
+  padding: 16px;
+  margin-bottom: 13px;
+  border: 1px solid #E5EBF0;
+  border-radius: 10px;
+}
+
+.outgoing-message {
+  background: #FFFFFF;
+  border-left: 4px solid var(--teal);
+}
+
+.incoming-message {
+  background: #F0F7F6;
+  border-left: 4px solid #20A67A;
+}
+
+/* Message sender and date. */
+.conversation-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.conversation-message-header strong {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+.conversation-message-header span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* Message text. */
+.conversation-message p {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive layout for tablets and mobile. */
+@media (max-width: 750px) {
+  .conversation-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .conversation-contact-details {
+    grid-template-columns: 1fr;
+  }
+
+  .conversation-modal {
+    padding: 18px;
+  }
+
+  .conversation-message-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* Style the individual Remove button in Dashboard Recent Leads. */
+.dashboard-remove-button {
+  background: #fff1f0;
+  color: #c0392b;
+  border: 1px solid #f0c5c1;
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dashboard-remove-button:hover {
+  background: #c0392b;
+  color: #ffffff;
+  border-color: #c0392b;
+}
+/* Sidebar dropdown category container. */
+.nav-group {
+  width: 100%;
+}
+
+/* Dropdown category heading. */
+.nav-group-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* Category title takes the available space. */
+.nav-group-title {
+  flex: 1;
+}
+
+/* Highlight a category containing the selected module. */
+.nav-group-trigger.group-active {
+  color: #ffffff;
+}
+
+/* Dropdown arrow. */
+.nav-chevron {
+  margin-left: auto;
+  font-size: 13px;
+  transition: transform 0.2s ease;
+}
+
+/* Rotate arrow when dropdown is open. */
+.nav-chevron.rotated {
+  transform: rotate(180deg);
+}
+
+/* Container for dropdown modules. */
+.nav-group-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 5px 0 8px 17px;
+  padding-left: 12px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Individual module inside a dropdown. */
+.nav-subitem {
+  width: 100%;
+  min-height: 37px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #d5e0e9;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect for dropdown modules. */
+.nav-subitem:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+}
+
+/* Selected dropdown module. */
+.nav-subitem.active {
+  background: #2878a8;
+  color: #ffffff;
+}
+
+/* Small dot before each module name. */
+.nav-subitem-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #9bb6ca;
+}
+
+/* Selected module dot. */
+.nav-subitem.active .nav-subitem-dot {
+  background: #ffffff;
+}
+/* Workspace Admin profile wrapper. */
+.user-profile-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Make the administrator profile clickable. */
+.user-profile-wrapper .user-profile {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+
+/* Keep profile information properly aligned. */
+.user-profile-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 4px;
+}
+
+/* Profile dropdown menu. */
+.profile-dropdown {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  width: 100%;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  z-index: 1000;
+}
+
+/* Dropdown menu options. */
+.profile-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 10px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #253746;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-dropdown-item:hover {
+  background: #eaf3f8;
+}
+
+/* Divider between settings and logout. */
+.profile-dropdown-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 5px 0;
+}
+
+/* Highlight logout option. */
+.profile-dropdown-item.logout-item {
+  color: #dc3545;
+}
+
+.profile-dropdown-item.logout-item:hover {
+  background: #fff1f2;
+}
+/* ==========================================
+   AUTOREACH PREMIUM BLUE & WHITE THEME
+   ========================================== */
+
+/* Main sidebar background. */
+.sidebar {
+  background: #123B5D;
+}
+
+/* Sidebar hover and active navigation. */
+.nav-item:hover {
+  background: #1C4D70;
+}
+
+.nav-item.active {
+  background: #1C4D70;
+  box-shadow: inset 3px 0 0 #8FB6D1;
+}
+
+/* Brand logo and brand highlight. */
+.brand-mark {
+  background: #2878A8;
+}
+
+.brand-name span {
+  color: #8FC5E5;
+}
+
+/* Main navigation dropdown. */
+.nav-subitem.active {
+  background: #2878A8;
+}
+
+/* Page headings and accent labels. */
+.eyebrow {
+  color: #2878A8;
+}
+
+/* Primary buttons. */
+.primary-button {
+  background: #2878A8;
+}
+
+.primary-button:hover {
+  background: #1D628E;
+}
+
+/* Secondary buttons. */
+.secondary-button {
+  color: #2878A8;
+  border-color: #2878A8;
+}
+
+/* Links and action buttons. */
+.text-button {
+  color: #2878A8;
+}
+
+/* Icons and highlighted elements. */
+.stat-icon,
+.upload-symbol,
+.icp-intro-icon,
+.preview-icon,
+.placeholder-icon,
+.discovery-banner-icon {
+  color: #2878A8;
+}
+
+/* Soft blue icon backgrounds. */
+.upload-symbol,
+.icp-intro-icon,
+.preview-icon,
+.placeholder-icon,
+.discovery-banner-icon,
+.form-step {
+  background: #EAF3F8;
+}
+
+/* ICP introduction panel. */
+.icp-intro {
+  background: #F5FAFD;
+  border-color: #D8E7F1;
+}
+
+/* Lead discovery banner. */
+.discovery-banner {
+  background: linear-gradient(110deg, #EAF3F8, #FFFFFF);
+  border-color: #D8E7F1;
+}
+
+/* Discovery counter. */
+.discovery-banner-count strong {
+  color: #2878A8;
+}
+
+/* Discovery results label. */
+.results-count {
+  background: #EAF3F8;
+  color: #2878A8;
+}
+
+/* Lead table hover. */
+.lead-table tbody tr:hover {
+  background: #F2F7FB;
+}
+
+/* Clickable lead rows. */
+.clickable-lead-row:hover {
+  background: #EAF3F8;
+}
+
+/* Search and form focus effects. */
+.search-input:focus,
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus,
+.lead-filters select:focus {
+  border-color: #2878A8;
+  box-shadow: 0 0 0 3px rgba(40, 120, 168, 0.10);
+}
+
+/* Qualification progress. */
+.qualification-progress div {
+  background: #2878A8;
+}
+
+/* Dashboard and lead popup headings. */
+.lead-modal-header h2,
+.qualification-popup-section h3 {
+  color: #123B5D;
+}
+
+/* Conversation card hover. */
+.conversation-card:hover {
+  background: #F0F7FB;
+  border-color: #2878A8;
+}
+
+/* Conversation message accent. */
+.outgoing-message {
+  border-left-color: #2878A8;
+}
+
+/* Dashboard popup close button. */
+.dashboard-modal-close:hover {
+  background: #EAF3F8;
+  color: #2878A8;
+}
+
+/* Dashboard keyboard focus. */
+.dashboard-stat-card:focus-visible {
+  outline-color: #2878A8;
+}
+
+/* Dashboard popup empty-state icon. */
+.dashboard-modal-empty > span {
+  color: #2878A8;
+}
+
+/* Lead popup backgrounds. */
+.lead-detail-item,
+.qualification-popup-section {
+  background: #F4F7FA;
+}
+
+/* Profile dropdown hover. */
+.profile-dropdown-item:hover {
+  background: #EAF3F8;
+}
+/* =========================================
+   AUTOREACH - HORIZONTAL TOP NAVIGATION
+   ========================================= */
+
+/* Main application layout */
+/* Horizontal application workspace. */
+.horizontal-app-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--background, #F4F7FA);
+}
+
+/* Top navigation header. */
+.horizontal-header {
+  position: relative;
+  z-index: 1000;
+  width: 100%;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E1E8EF;
+  box-shadow: 0 3px 14px rgba(18, 59, 93, 0.06);
+}
+
+/* Brand, navigation and action controls */
+.horizontal-header-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  min-height: 76px;
+  padding: 10px 28px;
+}
+
+/* AutoReach brand button */
+.horizontal-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Brand logo */
+.horizontal-brand .brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #123B5D;
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* Brand name */
+.horizontal-brand .brand-name {
+  display: flex;
+  flex-direction: column;
+  color: #123B5D;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.horizontal-brand .brand-name span {
+  color: #2878A8;
+}
+
+.horizontal-brand .brand-name small {
+  margin-top: 4px;
+  color: #718397;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+/* Horizontal navigation */
+.horizontal-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Main navigation links */
+.horizontal-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #536779;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.horizontal-nav-link:hover {
+  background: #EAF3F8;
+  color: #123B5D;
+}
+
+.horizontal-nav-link.active {
+  background: #EAF3F8;
+  border-color: #D6E7F1;
+  color: #123B5D;
+}
+
+.horizontal-nav-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #2878A8;
+}
+
+/* Each dropdown category wrapper */
+.horizontal-nav-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Dropdown arrow */
+.horizontal-nav-link .nav-chevron {
+  display: inline-block;
+  margin-left: 1px;
+  color: #8291A2;
+  font-size: 11px;
+  transition: transform 0.25s ease;
+}
+
+.horizontal-nav-link .nav-chevron.rotated {
+  transform: rotate(180deg);
+}
+
+/* Dropdown open state */
+.horizontal-dropdown-trigger.dropdown-open {
+  background: #EAF3F8;
+  color: #123B5D;
+  border-color: #D6E7F1;
+}
+
+/* Pending count on AI & Outreach */
+.horizontal-nav-link .nav-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 20px;
+  background: #D65B5B;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Dropdown panel */
+.horizontal-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  z-index: 2000;
+  width: 250px;
+  padding: 9px;
+  border: 1px solid #E1E8EF;
+  border-radius: 13px;
+  background: #FFFFFF;
+  box-shadow: 0 14px 35px rgba(18, 59, 93, 0.15);
+  transform-origin: top center;
+  animation: horizontalDropdownIn 0.22s ease both;
+}
+
+/* Dropdown animation */
+@keyframes horizontalDropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-9px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Dropdown heading */
+.horizontal-dropdown-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #EAF0F5;
+  color: #123B5D;
+  font-size: 12px;
+}
+
+.horizontal-dropdown-heading span {
+  color: #2878A8;
+  font-size: 17px;
+}
+
+/* Dropdown module buttons */
+.horizontal-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #536779;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 550;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.horizontal-dropdown-item:hover {
+  padding-left: 16px;
+  background: #EAF3F8;
+  color: #123B5D;
+}
+
+.horizontal-dropdown-item.active {
+  background: #EAF3F8;
+  color: #123B5D;
+  font-weight: 700;
+}
+
+/* Small dot before dropdown modules */
+.dropdown-item-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #8FB6D1;
+}
+
+.horizontal-dropdown-item.active .dropdown-item-dot {
+  background: #2878A8;
+}
+
+/* Pending approval count inside dropdown */
+.dropdown-item-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  margin-left: auto;
+  padding: 0 5px;
+  border-radius: 20px;
+  background: #FCEAEA;
+  color: #C94D4D;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Right-side header controls */
+.horizontal-header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+/* Approval Mode */
+.horizontal-header-actions .approval-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #536779;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.horizontal-header-actions .approval-mode i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #20A67A;
+  box-shadow: 0 0 0 3px rgba(32, 166, 122, 0.12);
+}
+
+/* Pause and Resume button */
+.horizontal-header-actions .pause-button {
+  min-height: 37px;
+  padding: 0 13px;
+  border: 1px solid #D6E7F1;
+  border-radius: 8px;
+  background: #EAF3F8;
+  color: #123B5D;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.horizontal-header-actions .pause-button:hover {
+  background: #DCECF5;
+  border-color: #8FB6D1;
+}
+
+.horizontal-header-actions .pause-button.paused {
+  background: #FFF1E8;
+  border-color: #F1C5A8;
+  color: #B75B2B;
+}
+
+/* Workspace Admin profile */
+.horizontal-profile-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.horizontal-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 4px 8px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.horizontal-user-profile:hover {
+  background: #F4F7FA;
+}
+
+.horizontal-user-profile .user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #123B5D;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.horizontal-user-profile .user-profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.horizontal-user-profile .user-profile-info strong {
+  color: #253746;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.horizontal-user-profile .user-profile-info small {
+  color: #8291A2;
+  font-size: 10px;
+}
+
+.horizontal-user-profile .user-menu {
+  color: #718397;
+  font-size: 15px;
+}
+
+/* Profile dropdown */
+.horizontal-profile-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  bottom: auto;
+  left: auto;
+  z-index: 2100;
+  width: 190px;
+  padding: 8px;
+  border: 1px solid #E1E8EF;
+  border-radius: 11px;
+  background: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(18, 59, 93, 0.14);
+  animation: horizontalDropdownIn 0.2s ease both;
+}
+
+/* Breadcrumb */
+.horizontal-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 35px;
+  padding: 0 30px 10px;
+  color: #8291A2;
+  font-size: 11px;
+}
+
+.horizontal-breadcrumb strong {
+  color: #123B5D;
+  font-weight: 700;
+}
+
+.breadcrumb-separator {
+  color: #B5C1CC;
+}
+
+/* Main workspace content below navigation. */
+.horizontal-main-area {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: #F4F7FA;
+}
+
+/* Keep the selected module's own content scrollable. */
+.horizontal-main-area > .page-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* Keep modules that use their own scroll container working. */
+.horizontal-main-area > .settings-activity-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* Pause banner spacing */
+.horizontal-main-area > .pause-banner {
+  flex-shrink: 0;
+  margin: 12px 28px 0;
+}
+
+/* =========================================
+   RESPONSIVE NAVIGATION
+   ========================================= */
+
+@media (max-width: 1250px) {
+  .horizontal-header-main {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    padding: 12px 20px;
+  }
+
+  .horizontal-nav {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .horizontal-header-actions {
+    margin-left: auto;
+  }
+
+  .horizontal-dropdown-menu {
+    top: calc(100% + 7px);
+  }
+}
+
+@media (max-width: 700px) {
+  .horizontal-header-main {
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .horizontal-brand .brand-mark {
+    width: 37px;
+    height: 37px;
+    font-size: 20px;
+  }
+
+  .horizontal-brand .brand-name {
+    font-size: 18px;
+  }
+
+  .horizontal-header-actions {
+    gap: 7px;
+  }
+
+  .horizontal-header-actions .approval-mode {
+    display: none;
+  }
+
+  .horizontal-header-actions .pause-button {
+    min-height: 34px;
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .horizontal-user-profile {
+    padding: 3px;
+  }
+
+  .horizontal-user-profile .user-profile-info {
+    display: none;
+  }
+
+  .horizontal-user-profile .user-menu {
+    display: none;
+  }
+
+  .horizontal-nav {
+    gap: 5px;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding: 3px 0 7px;
+    scrollbar-width: thin;
+  }
+
+  .horizontal-nav-link {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .horizontal-dropdown-menu {
+    position: fixed;
+    top: auto;
+    left: 12px;
+    width: min(280px, calc(100vw - 24px));
+    margin-top: 5px;
+  }
+
+  .horizontal-breadcrumb {
+    padding: 0 16px 10px;
+    font-size: 10px;
+  }
+
+  .horizontal-main-area > .pause-banner {
+    margin: 10px 14px 0;
+  }
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .horizontal-dropdown-menu,
+  .horizontal-profile-dropdown {
+    animation: none;
+  }
+
+  .horizontal-nav-link,
+  .horizontal-dropdown-item,
+  .horizontal-user-profile,
+  .horizontal-header-actions .pause-button {
+    transition: none;
+  }
+}
+/* =========================================
+   FIX: HORIZONTAL LAYOUT OVERLAPPING
+   ========================================= */
+
+/* Main application */
+.horizontal-app-shell {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  height: 100vh !important;
+  min-height: 100vh !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+/* Hide the old sidebar layout completely */
+.horizontal-app-shell > .sidebar {
+  display: none !important;
+}
+
+/* Header must stay above page content */
+.horizontal-header {
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  z-index: 1000 !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+  height: auto !important;
+}
+
+/* Header content */
+.horizontal-header-main {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 76px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Navigation must remain horizontal */
+.horizontal-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  position: relative !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+/* Dropdown categories */
+.horizontal-nav-group {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-shrink: 0 !important;
+}
+
+/* Dropdown panel must appear below its category */
+.horizontal-dropdown-menu {
+  position: absolute !important;
+  top: calc(100% + 12px) !important;
+  left: 0 !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 3000 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 250px !important;
+  height: auto !important;
+  max-height: 70vh !important;
+  overflow-y: auto !important;
+}
+
+/* Dropdown items must appear one below another */
+.horizontal-dropdown-item {
+  display: flex !important;
+  flex-direction: row !important;
+  position: relative !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Header action controls */
+.horizontal-header-actions {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Breadcrumb */
+.horizontal-breadcrumb {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Main page must start below the header */
+.horizontal-main-area {
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Each page occupies the available workspace */
+.horizontal-main-area > .page-content,
+.horizontal-main-area > .settings-activity-scroll {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
+}
+
+/* Profile dropdown positioning */
+.horizontal-profile-wrapper {
+  position: relative !important;
+}
+
+.horizontal-profile-dropdown {
+  position: absolute !important;
+  top: calc(100% + 10px) !important;
+  right: 0 !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 3000 !important;
+}
+
+/* Prevent old sidebar navigation styles from affecting new navigation */
+.horizontal-nav .nav-item,
+.horizontal-nav .nav-group,
+.horizontal-nav .nav-group-items {
+  position: relative !important;
+  width: auto !important;
+  height: auto !important;
+  transform: none !important;
+}
+
+/* Mobile layout */
+@media (max-width: 1250px) {
+  .horizontal-header-main {
+    flex-wrap: wrap !important;
+  }
+
+  .horizontal-nav {
+    order: 3 !important;
+    flex-basis: 100% !important;
+    flex-wrap: wrap !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .horizontal-nav {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+  }
+}
+
+/* =========================================
+   HORIZONTAL HEADER - SPACING FIX
+========================================= */
+
+.horizontal-header {
+  width: 100%;
+  position: relative;
+  z-index: 1000;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.horizontal-header-main {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 24px !important;
+  width: 100%;
+  padding: 16px 28px !important;
+  box-sizing: border-box;
+}
+
+/* Brand section */
+.horizontal-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap;
+}
+
+/* Navigation links */
+.horizontal-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: nowrap !important;
+  gap: 12px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.horizontal-nav-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 11px 13px !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  min-height: 42px;
+}
+
+.horizontal-nav-group {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* Dropdown menus */
+.horizontal-dropdown-menu {
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  left: 0 !important;
+  z-index: 2000 !important;
+  width: 250px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* Right-side actions */
+.horizontal-header-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 14px !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+.horizontal-profile-wrapper {
+  position: relative !important;
+  flex-shrink: 0 !important;
+}
+
+.horizontal-user-profile {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  white-space: nowrap !important;
+}
+
+/* Breadcrumb */
+.horizontal-breadcrumb {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  padding: 12px 28px !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tablet and smaller screens */
+@media (max-width: 1250px) {
+  .horizontal-header-main {
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+  }
+
+  .horizontal-nav {
+    order: 3;
+    flex-basis: 100% !important;
+    justify-content: flex-start !important;
+    flex-wrap: wrap !important;
+  }
+
+  .horizontal-header-actions {
+    margin-left: auto;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 700px) {
+  .horizontal-header-main {
+    padding: 12px 16px !important;
+  }
+
+  .horizontal-nav {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    justify-content: flex-start !important;
+    width: 100%;
+  }
+
+  .horizontal-header-actions {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  .horizontal-breadcrumb {
+    padding: 10px 16px !important;
+  }
+}
+
+/* ==========================================
+   AUTOREACH - CLEAN HORIZONTAL HEADER FIX
+   ========================================== */
+
+/* Main workspace */
+.horizontal-app-shell {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
+  background: #F4F7FA;
+}
+
+/* Hide the previous vertical sidebar */
+.horizontal-app-shell > .sidebar {
+  display: none !important;
+}
+
+/* Header container */
+.horizontal-header {
+  position: relative !important;
+  z-index: 1000;
+  width: 100%;
+  flex-shrink: 0;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E1E8EF;
+  box-shadow: 0 3px 14px rgba(18, 59, 93, 0.06);
+  overflow: visible !important;
+}
+
+/* Desktop header: brand | navigation | actions */
+.horizontal-header-main {
+  display: grid !important;
+  grid-template-columns: auto minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  justify-content: initial !important;
+  gap: 18px !important;
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 24px !important;
+  box-sizing: border-box;
+}
+
+/* Brand */
+.horizontal-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.horizontal-brand .brand-mark {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+/* Navigation */
+.horizontal-nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-wrap: nowrap !important;
+  gap: 5px !important;
+  min-width: 0;
+  width: 100%;
+  overflow: visible !important;
+}
+
+.horizontal-nav-group {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  flex-shrink: 0;
+}
+
+.horizontal-nav-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-height: 42px;
+  padding: 9px 10px !important;
+  font-size: 12px;
+  white-space: nowrap !important;
+  flex-shrink: 0;
+}
+
+/* Header buttons and profile */
+.horizontal-header-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-direction: row !important;
+  gap: 10px !important;
+  flex-shrink: 0;
+  white-space: nowrap !important;
+}
+
+.horizontal-header-actions .approval-mode {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.horizontal-header-actions .pause-button {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.horizontal-profile-wrapper {
+  position: relative !important;
+  flex-shrink: 0;
+}
+
+.horizontal-user-profile {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  white-space: nowrap;
+}
+
+/* Navigation dropdown */
+.horizontal-dropdown-menu {
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  left: 0 !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 3000 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  width: 250px !important;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+/* Profile dropdown */
+.horizontal-profile-dropdown {
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  right: 0 !important;
+  left: auto !important;
+  bottom: auto !important;
+  z-index: 3000 !important;
+}
+
+/* Breadcrumb */
+.horizontal-breadcrumb {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  width: 100%;
+  padding: 10px 28px !important;
+  box-sizing: border-box;
+}
+
+/* Main workspace content */
+.horizontal-main-area {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden !important;
+  background: #F4F7FA;
+}
+
+.horizontal-main-area > .page-content,
+.horizontal-main-area > .settings-activity-scroll {
+  flex: 1 1 auto !important;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto !important;
+  overflow-x: hidden;
+}
+
+.horizontal-main-area > .pause-banner {
+  flex-shrink: 0;
+  margin: 12px 28px 0;
+}
+
+/* ==========================================
+   TABLET HEADER
+   ========================================== */
+
+@media (max-width: 1450px) {
+  .horizontal-header-main {
+    grid-template-columns: auto minmax(0, 1fr) !important;
+    gap: 12px 18px !important;
+    padding: 12px 20px !important;
+  }
+
+  .horizontal-header-actions {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  .horizontal-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: flex-start !important;
+    flex-wrap: wrap !important;
+    padding: 5px 0;
+  }
+}
+
+/* ==========================================
+   MOBILE HEADER
+   ========================================== */
+
+@media (max-width: 700px) {
+  .horizontal-header-main {
+    grid-template-columns: 1fr auto !important;
+    gap: 10px !important;
+    padding: 11px 14px !important;
+  }
+
+  .horizontal-brand .brand-mark {
+    width: 36px;
+    height: 36px;
+    font-size: 19px;
+  }
+
+  .horizontal-brand .brand-name {
+    font-size: 17px;
+  }
+
+  .horizontal-brand .brand-name small {
+    font-size: 7px;
+  }
+
+  .horizontal-header-actions {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 7px !important;
+  }
+
+  .horizontal-header-actions .approval-mode {
+    display: none !important;
+  }
+
+  .horizontal-header-actions .pause-button {
+    min-height: 33px;
+    padding: 0 8px;
+    font-size: 10px;
+  }
+
+  .horizontal-user-profile {
+    padding: 2px;
+  }
+
+  .horizontal-user-profile .user-profile-info,
+  .horizontal-user-profile .user-menu {
+    display: none !important;
+  }
+
+  .horizontal-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+    padding: 5px 0 8px;
+    scrollbar-width: thin;
+  }
+
+  .horizontal-nav-link {
+    min-height: 37px;
+    padding: 8px 10px !important;
+    font-size: 11px;
+  }
+
+  .horizontal-dropdown-menu {
+    position: fixed !important;
+    top: auto !important;
+    left: 12px !important;
+    width: min(270px, calc(100vw - 24px)) !important;
+    max-height: 65vh;
+  }
+
+  .horizontal-breadcrumb {
+    padding: 10px 15px !important;
+    font-size: 10px;
+  }
+
+  .horizontal-main-area > .pause-banner {
+    margin: 10px 14px 0;
+  }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .horizontal-dropdown-menu,
+  .horizontal-profile-dropdown {
+    animation: none !important;
+  }
+
+  .horizontal-nav-link,
+  .horizontal-dropdown-item {
+    transition: none !important;
+  }
+}
+/* Reduce Workspace Admin profile section width */
+.profile-menu {
+  width: auto !important;
+  min-width: 0 !important;
+  flex: 0 0 auto !important;
+}
+
+.profile-menu-button {
+  width: auto !important;
+  min-width: 0 !important;
+  padding: 8px 10px !important;
+  gap: 8px !important;
+  white-space: nowrap;
+}
+/* Make Workspace Admin same width as Approval Mode */
+.profile-menu {
+  width: 145px !important;
+  min-width: 145px !important;
+  max-width: 145px !important;
+  flex: 0 0 145px !important;
+}
+
+.profile-menu-button {
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 8px 10px !important;
+  display: flex !important;
+  justify-content: center !important;
+  gap: 5px !important;
+}
+
+.profile-menu-button .profile-info {
+  display: none !important;
+}
+.profile-menu {
+  width: 145px !important;
+  min-width: 145px !important;
+  max-width: 145px !important;
+  flex: 0 0 145px !important;
+}
+
+.profile-menu-button {
+  width: 145px !important;
+  min-width: 145px !important;
+  max-width: 145px !important;
+  box-sizing: border-box !important;
+  justify-content: center !important;
+  padding: 8px !important;
+  gap: 6px !important;
+}
+
+.profile-menu-button .profile-info {
+  display: none !important;
+}
+/* Workspace Admin - Compact Width */
+.horizontal-profile-wrapper {
+  width: 145px !important;
+  min-width: 145px !important;
+  max-width: 145px !important;
+  flex: 0 0 145px !important;
+}
+
+.horizontal-user-profile {
+  width: 145px !important;
+  min-width: 145px !important;
+  max-width: 145px !important;
+  box-sizing: border-box !important;
+  padding: 7px 9px !important;
+  gap: 7px !important;
+  justify-content: center !important;
+}
+
+.horizontal-user-profile .user-profile-info {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+}
+
+.horizontal-user-profile .user-profile-info strong {
+  font-size: 11px !important;
+  white-space: nowrap !important;
+}
+
+.horizontal-user-profile .user-profile-info small {
+  display: none !important;
+}
+
+.horizontal-user-profile .user-avatar {
+  flex-shrink: 0 !important;
+}
+
+.horizontal-user-profile .user-menu {
+  flex-shrink: 0 !important;
+}
+
+/* AutoReach A + Growth Arrow Logo */
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-growth-icon {
+  display: flex;
+  width: 38px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  color: #d5d8da;
+}
+
+.brand-growth-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+/* Center Navigation Bar */
+.horizontal-nav {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  border-top: 3px solid #2878A8 !important;
+  padding-top: 12px !important;
+  gap: 25px !important;
+}
+
+/* Center Navigation Items */
+.horizontal-nav > * {
+  flex-shrink: 0;
+}
+
+/* Center the complete navigation bar */
+.horizontal-nav {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  gap: 25px !important;
+  padding: 13px 15px 8px !important;
+  border-top: 3px solid #2878A8 !important;
+  box-sizing: border-box !important;
+}
+
+/* Keep navigation items aligned */
+.horizontal-nav-link {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  white-space: nowrap !important;
+}
+
+/* Dropdown positioning */
+.horizontal-nav-group {
+  position: relative !important;
+}
+
+/* Dropdown appearance */
+.horizontal-dropdown-menu {
+  top: calc(100% + 10px) !important;
+  min-width: 210px !important;
+  padding: 7px !important;
+}
+
+/* Remove dropdown heading completely */
+.horizontal-dropdown-heading {
+  display: none !important;
+}
+
+@media (max-width: 700px) {
+  .horizontal-nav {
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    gap: 12px !important;
+  }
+}
+
+/* =========================================
+   AUTOREACH - PREMIUM NAVIGATION BAR
+========================================= */
+
+.horizontal-nav {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  gap: 25px !important;
+  padding: 14px 18px !important;
+
+  background: #EAF0F5 !important;
+  border: 1.5px solid #B9CCDC !important;
+  border-top: 3px solid #123B5D !important;
+  border-radius: 10px !important;
+
+  box-shadow: 0 4px 12px rgba(18, 59, 93, 0.08) !important;
+  box-sizing: border-box !important;
+}
+
+.horizontal-nav-link {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+
+  padding: 10px 15px !important;
+  border-radius: 8px !important;
+
+  color: #25445E !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  white-space: nowrap !important;
+
+  transition: all 0.2s ease !important;
+}
+
+.horizontal-nav-link:hover {
+  background: #D7E6F1 !important;
+  color: #123B5D !important;
+}
+
+.horizontal-nav-link.active,
+.horizontal-nav-link[aria-current="page"] {
+  background: #123B5D !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 3px 8px rgba(18, 59, 93, 0.15) !important;
+}
+
+.horizontal-nav-group {
+  position: relative !important;
+}
+
+.horizontal-dropdown-menu {
+  top: calc(100% + 10px) !important;
+  min-width: 220px !important;
+  padding: 8px !important;
+  background: #F8FBFD !important;
+  border: 1px solid #C7D8E5 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 25px rgba(18, 59, 93, 0.14) !important;
+}
+
+/* Navigation Bar - Updated Border Style */
+.horizontal-nav {
+  border-top: none !important;
+  border: 1px solid #D7E4EE !important;
+  border-radius: 10px !important;
+  background: #EAF0F5 !important;
+  box-shadow: 0 4px 12px rgba(18, 59, 93, 0.08) !important;
+}
+
+/* Navigation font size */
+.horizontal-nav-link {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+/* ==========================================
+   AUTOREACH - MIDNIGHT NAVY + ELECTRIC BLUE
+   FINAL THEME OVERRIDE
+   ========================================== */
+
+
+/* Main application background */
+.horizontal-app-shell,
+.horizontal-main-area {
+  background: #EAF0F5 !important;
+}
+
+/* Main header */
+.horizontal-header {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #DCE3E9 !important;
+  box-shadow: 0 3px 14px rgba(16, 29, 44, 0.07) !important;
+}
+
+/* AutoReach brand */
+.horizontal-brand .brand-mark {
+  background: #101D2C !important;
+  color: #FFFFFF !important;
+}
+
+.horizontal-brand .brand-name {
+  color: #101D2C !important;
+}
+
+.horizontal-brand .brand-name span {
+  color: #3478B8 !important;
+}
+
+/* Navigation bar */
+.horizontal-nav {
+  background: #EAF0F5 !important;
+  border: 1px solid #D7E4EE !important;
+  border-top: 1px solid #D7E4EE !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 12px rgba(16, 29, 44, 0.07) !important;
+}
+
+/* Navigation links */
+.horizontal-nav-link {
+  color: #253746 !important;
+}
+
+.horizontal-nav-link:hover {
+  background: #D7E6F1 !important;
+  color: #101D2C !important;
+}
+
+.horizontal-nav-link.active,
+.horizontal-nav-link[aria-current="page"] {
+  background: #101D2C !important;
+  color: #FFFFFF !important;
+}
+
+/* Navigation icons */
+.horizontal-nav-icon {
+  color: #3478B8 !important;
+}
+
+.horizontal-nav-link.active .horizontal-nav-icon {
+  color: #FFFFFF !important;
+}
+
+/* Dropdown menus */
+.horizontal-dropdown-menu,
+.horizontal-profile-dropdown {
+  background: #FFFFFF !important;
+  border-color: #DCE3E9 !important;
+  box-shadow: 0 12px 30px rgba(16, 29, 44, 0.13) !important;
+}
+
+.horizontal-dropdown-item {
+  color: #253746 !important;
+}
+
+.horizontal-dropdown-item:hover,
+.horizontal-dropdown-item.active {
+  background: #EAF0F5 !important;
+  color: #101D2C !important;
+}
+
+.dropdown-item-dot {
+  background: #69A9E8 !important;
+}
+
+.horizontal-dropdown-item.active .dropdown-item-dot {
+  background: #3478B8 !important;
+}
+
+/* Header controls */
+.horizontal-header-actions .approval-mode {
+  color: #253746 !important;
+}
+
+.horizontal-header-actions .pause-button {
+  background: #EAF0F5 !important;
+  border-color: #D7E4EE !important;
+  color: #101D2C !important;
+}
+
+.horizontal-header-actions .pause-button:hover {
+  background: #D7E6F1 !important;
+}
+
+.horizontal-user-profile .user-avatar {
+  background: #101D2C !important;
+}
+
+/* Breadcrumb */
+.horizontal-breadcrumb strong {
+  color: #101D2C !important;
+}
+
+/* Page headings */
+.eyebrow {
+  color: #3478B8 !important;
+}
+
+/* Primary buttons */
+.primary-button {
+  background: #3478B8 !important;
+  color: #FFFFFF !important;
+}
+
+.primary-button:hover {
+  background: #28649B !important;
+}
+
+/* Secondary buttons */
+.secondary-button {
+  color: #3478B8 !important;
+  border-color: #3478B8 !important;
+}
+
+.secondary-button:hover {
+  background: #EAF0F5 !important;
+}
+
+/* Links and highlighted text */
+.text-button {
+  color: #3478B8 !important;
+}
+
+/* Icons and accent backgrounds */
+.stat-icon,
+.upload-symbol,
+.icp-intro-icon,
+.preview-icon,
+.placeholder-icon,
+.discovery-banner-icon {
+  color: #3478B8 !important;
+}
+
+.upload-symbol,
+.icp-intro-icon,
+.preview-icon,
+.placeholder-icon,
+.discovery-banner-icon,
+.form-step {
+  background: #EAF0F5 !important;
+}
+
+/* ICP and Discovery sections */
+.icp-intro {
+  background: #F5F8FB !important;
+  border-color: #D7E4EE !important;
+}
+
+.discovery-banner {
+  background: linear-gradient(110deg, #EAF0F5, #FFFFFF) !important;
+  border-color: #D7E4EE !important;
+}
+
+.discovery-banner-count strong,
+.results-count {
+  color: #3478B8 !important;
+}
+
+.results-count {
+  background: #EAF0F5 !important;
+}
+
+/* Tables */
+.lead-table tbody tr:hover,
+.dashboard-modal-table tbody tr:hover {
+  background: #F0F5FA !important;
+}
+
+/* Form focus */
+.search-input:focus,
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus,
+.lead-filters select:focus,
+.add-text-form input:focus,
+.add-text-form select:focus,
+.add-text-form textarea:focus {
+  border-color: #3478B8 !important;
+  box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.12) !important;
+}
+
+/* Qualification progress */
+.qualification-progress div {
+  background: #3478B8 !important;
+}
+
+/* Dashboard and lead popups */
+.dashboard-modal,
+.lead-modal {
+  background: #FFFFFF !important;
+  border-color: #DCE3E9 !important;
+}
+
+.dashboard-modal-close:hover {
+  background: #EAF0F5 !important;
+  color: #3478B8 !important;
+}
+
+.dashboard-modal-empty > span {
+  color: #3478B8 !important;
+}
+
+.lead-detail-item,
+.qualification-popup-section,
+.conversation-contact-details > div {
+  background: #F4F7FA !important;
+  border-color: #DCE3E9 !important;
+}
+
+/* Conversation cards */
+.conversation-card:hover {
+  background: #F0F5FA !important;
+  border-color: #3478B8 !important;
+}
+
+.outgoing-message {
+  border-left-color: #3478B8 !important;
+}
+
+/* Clickable dashboard cards */
+.dashboard-stat-card:focus-visible {
+  outline-color: #3478B8 !important;
+}
+
+/* Dashboard remove button */
+.dashboard-remove-button:hover {
+  background: #C0392B !important;
+  color: #FFFFFF !important;
+}
+
+/* Smooth transitions */
+.horizontal-nav-link,
+.horizontal-dropdown-item,
+.primary-button,
+.secondary-button,
+.conversation-card {
+  transition: all 0.2s ease !important;
+}
+
+/* Mobile navigation */
+@media (max-width: 700px) {
+  .horizontal-nav {
+    background: #EAF0F5 !important;
+    border: 1px solid #D7E4EE !important;
+  }
+}
+
+/* ==========================================
+   AUTOREACH - STABLE MAIN WORKSPACE FIX
+   ========================================== */
+
+/* Main application container */
+.horizontal-app-shell {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  height: 100vh !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* Header should keep its natural height */
+.horizontal-header {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* Main workspace */
+.horizontal-main-area {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  box-sizing: border-box !important;
+}
+
+/* All module pages */
+.horizontal-main-area > .page-content,
+.horizontal-main-area > .settings-activity-scroll {
+  display: block !important;
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+  overflow-x: auto !important;
+  overflow-y: auto !important;
+}
+
+/* Prevent child elements from forcing parent width */
+.horizontal-main-area > .page-content > *,
+.horizontal-main-area > .settings-activity-scroll > * {
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Keep pause banner visible */
+.horizontal-main-area > .pause-banner {
+  flex-shrink: 0 !important;
+}
+
+/* Mobile workspace */
+@media (max-width: 700px) {
+  .horizontal-main-area > .page-content,
+  .horizontal-main-area > .settings-activity-scroll {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
+.brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.brand-mark .ai-brain-logo {
+  width: 38px;
+  height: 38px;
+}
+
+.brand-name {
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.brand-name span {
+  color: #69A9E8;
+}
+.horizontal-brand {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  gap: 10px !important;
+}
+
+.brand-name {
+  display: inline-block !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  font-size: 23px;
+}
+
+.brand-name span {
+  display: inline !important;
+}
+.horizontal-nav {
+  border: 1px solid #69A9E8 !important;
+}
+.horizontal-nav {
+  border: 1px solid #101D2C !important;
+  background: #101D2C !important;
+}
+.horizontal-nav-link {
+  color: #FFFFFF !important;
+}
+
+.horizontal-nav-link:hover {
+  color: #FFFFFF !important;
+}
+.horizontal-nav-link:hover {
+  background: #1C3045 !important;
+  color: #FFFFFF !important;
+}
+
+.horizontal-nav-link.active,
+.horizontal-nav-link[aria-current="page"] {
+  background: #1C3045 !important;
+  color: #FFFFFF !important;
+}
+.horizontal-nav-dropdown:has(.horizontal-dropdown-item.active)
+.horizontal-nav-link {
+  background: #1C3045 !important;
+  color: #FFFFFF !important;
+}
+/* Restore Administration dropdown styling */
+.horizontal-header-actions .horizontal-dropdown-trigger {
+  background: #FFFFFF !important;
+  color: #253746 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  padding: 11px 13px !important;
+  border: 1px solid #DCE3E9 !important;
+}
+
+.horizontal-header-actions .horizontal-dropdown-trigger span {
+  color: #253746 !important;
+}
+
+/* Keep Administration hover styling */
+.horizontal-header-actions .horizontal-dropdown-trigger:hover,
+.horizontal-header-actions .horizontal-dropdown-trigger.active,
+.horizontal-header-actions .horizontal-dropdown-trigger.dropdown-open {
+  background: #EAF0F5 !important;
+  color: #253746 !important;
+}
+/* Administration button styling */
+.horizontal-header-actions .horizontal-dropdown-trigger {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 11px 13px !important;
+  background: transparent !important;
+  color: #253746 !important;
+}
+
+.horizontal-header-actions .horizontal-dropdown-trigger:hover,
+.horizontal-header-actions .horizontal-dropdown-trigger.active,
+.horizontal-header-actions .horizontal-dropdown-trigger.dropdown-open {
+  background: #EAF0F5 !important;
+  color: #253746 !important;
+}
+.horizontal-header-actions .horizontal-dropdown-trigger {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+/* Keep the open navigation dropdown button in navy theme */
+.horizontal-nav .horizontal-nav-link[aria-expanded="true"],
+.horizontal-nav .horizontal-nav-link.dropdown-open,
+.horizontal-nav .horizontal-nav-link.active {
+  background: #1C3045 !important;
+  color: #FFFFFF !important;
+  border-color: #69A9E8 !important;
+}
+
+.horizontal-nav .horizontal-nav-link[aria-expanded="true"]:hover,
+.horizontal-nav .horizontal-nav-link.dropdown-open:hover,
+.horizontal-nav .horizontal-nav-link.active:hover {
+  background: #1C3045 !important;
+  color: #FFFFFF !important;
+}
+
+/* Apply consistent Inter font across AutoReach */
+#root,
+#root * {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+
+/* Match navigation bar with login branding background */
+.horizontal-nav {
+  background: linear-gradient(
+    145deg,
+    #101D2C 0%,
+    #1C3045 65%,
+    #203D59 100%
+  ) !important;
+  border-color: #101D2C !important;
+}
+
+.horizontal-nav .horizontal-nav-link {
+  color: #FFFFFF !important;
+}
+
+.horizontal-nav .horizontal-nav-link:hover,
+.horizontal-nav .horizontal-nav-link.active,
+.horizontal-nav .horizontal-nav-link[aria-current="page"],
+.horizontal-nav .horizontal-nav-link[aria-expanded="true"] {
+  background: rgba(105, 169, 232, 0.18) !important;
+  color: #FFFFFF !important;
+  border-color: #69A9E8 !important;
+}
+
+/* =====================================
+   AUTOREACH - GLOBAL MODULE TYPOGRAPHY
+===================================== */
+
+/* Main module headings */
+.page-content h1 {
+  font-size: 24px !important;
+  font-weight: 700 !important;
+}
+
+/* Section headings */
+.page-content h2 {
+  font-size: 17px !important;
+  font-weight: 600 !important;
+}
+
+/* Card and smaller headings */
+.page-content h3 {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+/* Normal text */
+.page-content p {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* Form labels */
+.page-content label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Buttons */
+.page-content button {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Approval Mode ON/OFF toggle */
+.approval-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  border: 1px solid #DCE3E9;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #253746;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.approval-mode-toggle i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #20A67A;
+}
+
+.approval-mode-toggle strong {
+  font-size: 11px;
+}
+
+.approval-mode-toggle.is-off i {
+  background: #D65B5B;
+}
+
+.approval-mode-toggle.is-on strong {
+  color: #20A67A;
+}
+
+.approval-mode-toggle.is-off strong {
+  color: #D65B5B;
+}
+
+/* Remove Approval Mode border */
+.approval-mode-toggle {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove grey background from Pause All */
+.pause-button,
+.pause-button.paused {
+  background: linear-gradient(
+    145deg,
+    #101D2C 0%,
+    #1C3045 65%,
+    #203D59 100%
+  ) !important;
+
+  color: #FFFFFF !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove Pause All button background completely */
+.pause-button,
+.pause-button.paused {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #253746 !important;
+}

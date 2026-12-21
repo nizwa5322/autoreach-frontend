@@ -1,0 +1,695 @@
+
+/* =========================================
+   LEAD DISCOVERY - PAGE HEADING
+========================================= */
+
+.page-content:has(.discovery-banner) {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #253746;
+}
+
+.page-content:has(.discovery-banner) .page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+.page-content:has(.discovery-banner) .eyebrow {
+  color: #3478B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0 0 7px;
+}
+
+.page-content:has(.discovery-banner) .page-heading h1 {
+  color: #101D2C;
+  font-size: 27px;
+  margin: 0 0 7px;
+}
+
+.page-content:has(.discovery-banner) .page-subtitle {
+  color: #718397;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.page-content:has(.discovery-banner) .primary-button {
+  background: #3478B8;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 17px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.page-content:has(.discovery-banner) .primary-button:hover {
+  background: #28649B;
+  transform: translateY(-1px);
+}
+
+.discover-main-button {
+  white-space: nowrap;
+  padding: 12px 20px !important;
+}
+
+/* =========================================
+   DISCOVERY INTRODUCTION BANNER
+========================================= */
+
+.discovery-banner {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 21px 23px;
+  background: #EAF2FA;
+  border: 1px solid #D3E4F3;
+  border-radius: 12px;
+}
+
+.discovery-banner-icon {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #3478B8;
+  font-size: 29px;
+}
+
+.discovery-banner-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.discovery-banner-copy h3 {
+  color: #101D2C;
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.discovery-banner-copy p {
+  color: #61778C;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.discovery-banner-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 95px;
+  padding-left: 18px;
+  border-left: 1px solid #C9DCEB;
+}
+
+.discovery-banner-count strong {
+  color: #28649B;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.discovery-banner-count span {
+  color: #718397;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+/* =========================================
+   COMMON CONTENT CARD
+========================================= */
+
+.page-content:has(.discovery-banner) .content-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 12px;
+  padding: 21px;
+  box-shadow: 0 4px 14px rgba(16, 29, 44, 0.04);
+}
+
+.page-content:has(.discovery-banner) .section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.page-content:has(.discovery-banner) .section-heading h3 {
+  color: #101D2C;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.page-content:has(.discovery-banner) .section-heading p {
+  color: #8291A2;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* =========================================
+   ICP TARGETING CRITERIA
+========================================= */
+
+.icp-criteria-card {
+  border-left: 3px solid #3478B8 !important;
+}
+
+.text-button {
+  border: none;
+  background: transparent;
+  color: #3478B8;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.text-button:hover {
+  color: #28649B;
+  text-decoration: underline;
+}
+
+.criteria-chips {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.criteria-chips > span {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 13px;
+  background: #F4F7FA;
+  border: 1px solid #E5EBF0;
+  border-radius: 8px;
+  color: #253746;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.criteria-chips small {
+  color: #8291A2;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+/* =========================================
+   DISCOVERY STATISTICS
+========================================= */
+
+.discovery-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.discovery-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 11px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  box-shadow: 0 3px 12px rgba(16, 29, 44, 0.035);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discovery-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(16, 29, 44, 0.07);
+}
+
+.discovery-stat-card > span {
+  color: #718397;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.discovery-stat-card strong {
+  color: #101D2C;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.discovery-stat-card small {
+  color: #8291A2;
+  font-size: 10px;
+}
+
+/* =========================================
+   DISCOVERY MESSAGE
+========================================= */
+
+.discovery-message {
+  padding: 13px 16px;
+  border: 1px solid #CDE6D9;
+  background: #EAF6EF;
+  color: #20865F;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================================
+   DISCOVERED LEADS SECTION
+========================================= */
+
+.discovery-results {
+  min-width: 0;
+}
+
+.results-count {
+  background: #EAF2FA;
+  color: #28649B;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =========================================
+   SEARCH AND FILTERS
+========================================= */
+
+.lead-filters {
+  display: grid;
+  grid-template-columns: minmax(200px, 2fr) repeat(3, minmax(125px, 1fr));
+  gap: 10px;
+  margin-bottom: 19px;
+}
+
+.lead-filters input,
+.lead-filters select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 10px 11px;
+  border: 1px solid #DCE3E9;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: #253746;
+  font-family: inherit;
+  font-size: 11px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lead-filters input:focus,
+.lead-filters select:focus {
+  border-color: #3478B8;
+  box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.10);
+}
+
+.lead-filters input::placeholder {
+  color: #A0ACB8;
+}
+
+/* =========================================
+   LEADS TABLE
+========================================= */
+
+.page-content:has(.discovery-banner) .table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.lead-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.lead-table thead {
+  background: #F2F6FA;
+}
+
+.lead-table th {
+  color: #718397;
+  text-align: left;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 14px 12px;
+  border-bottom: 1px solid #DCE3E9;
+  white-space: nowrap;
+}
+
+.lead-table td {
+  color: #526579;
+  font-size: 11px;
+  padding: 14px 12px;
+  border-bottom: 1px solid #EDF1F5;
+  white-space: nowrap;
+}
+
+.lead-table td strong {
+  display: block;
+  color: #253746;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.contact-subtext {
+  display: block;
+  color: #8291A2;
+  font-size: 10px;
+}
+
+.clickable-lead-row {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.clickable-lead-row:hover {
+  background: #F1F6FB;
+}
+
+.clickable-lead-row:focus-visible {
+  outline: 2px solid #3478B8;
+  outline-offset: -2px;
+}
+
+.lead-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================================
+   LEAD SCORE BADGES
+========================================= */
+
+.score-pill {
+  display: inline-block;
+  min-width: 34px;
+  text-align: center;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.score-pill.high {
+  background: #E5F5EE;
+  color: #20865F;
+}
+
+.score-pill.medium {
+  background: #FFF4DE;
+  color: #B98223;
+}
+
+.score-pill.low-score {
+  background: #FCE8E8;
+  color: #C34D4D;
+}
+
+/* =========================================
+   LEAD STATUS BADGES
+========================================= */
+
+.lead-table .status-pill,
+.lead-details-grid .status-pill {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.lead-table .status-pill.qualified,
+.lead-details-grid .status-pill.qualified {
+  background: #E5F5EE;
+  color: #20865F;
+}
+
+.lead-table .status-pill.researching,
+.lead-details-grid .status-pill.researching {
+  background: #FFF4DE;
+  color: #B98223;
+}
+
+.lead-table .status-pill.new,
+.lead-details-grid .status-pill.new {
+  background: #EAF2FA;
+  color: #28649B;
+}
+
+/* =========================================
+   EMPTY TABLE MESSAGE
+========================================= */
+
+.page-content:has(.discovery-banner) .empty-cell {
+  text-align: center;
+  color: #8291A2;
+  font-size: 12px;
+  padding: 28px 15px;
+}
+
+/* =========================================
+   LEAD DETAILS POPUP
+========================================= */
+
+.lead-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(16, 29, 44, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.lead-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.2);
+  animation: leadModalAppear 0.2s ease;
+}
+
+@keyframes leadModalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Popup heading */
+
+.lead-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #E8EDF2;
+}
+
+.lead-modal-header h2 {
+  color: #101D2C;
+  font-size: 21px;
+  margin: 0 0 7px;
+}
+
+.lead-modal-header > div > p:last-child {
+  color: #8291A2;
+  font-size: 11px;
+  margin: 0;
+}
+
+.lead-modal-close {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: #F0F3F6;
+  color: #526579;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lead-modal-close:hover {
+  background: #FCE8E8;
+  color: #C34D4D;
+}
+
+/* Popup lead information */
+
+.lead-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  padding: 21px 0;
+}
+
+.lead-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px;
+  background: #F5F8FA;
+  border: 1px solid #E7EDF2;
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.lead-detail-item > span:first-child {
+  color: #8291A2;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.lead-detail-item strong {
+  color: #253746;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Popup footer */
+
+.lead-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid #E8EDF2;
+  padding-top: 17px;
+}
+
+/* =========================================
+   DEMO MODE INFORMATION
+========================================= */
+
+.page-content:has(.discovery-banner) .info-note {
+  background: #EAF2FA;
+  border: 1px solid #D3E4F3;
+  border-radius: 8px;
+  padding: 13px 16px;
+  color: #526F89;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1050px) {
+  .discovery-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lead-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lead-search {
+    grid-column: span 2;
+  }
+
+  .criteria-chips {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .page-content:has(.discovery-banner) .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .discovery-banner {
+    flex-wrap: wrap;
+  }
+
+  .discovery-banner-count {
+    min-width: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 9px;
+    border-left: none;
+    border-top: 1px solid #C9DCEB;
+    padding: 12px 0 0;
+  }
+
+  .discovery-banner-count strong {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .discovery-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .discovery-stat-card {
+    padding: 14px;
+  }
+
+  .discovery-stat-card strong {
+    font-size: 23px;
+  }
+
+  .criteria-chips {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lead-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .lead-search {
+    grid-column: span 1;
+  }
+
+  .lead-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lead-modal {
+    padding: 18px;
+  }
+
+  .page-content:has(.discovery-banner) .page-heading h1 {
+    font-size: 23px;
+  }
+}

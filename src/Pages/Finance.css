@@ -1,0 +1,368 @@
+/* Main layout of the Finance Management page. */
+.finance-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 20px 28px 30px;
+  box-sizing: border-box;
+  color: #253746;
+}
+
+/* Page heading and description. */
+.finance-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.finance-eyebrow {
+  color: #3478B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 7px;
+}
+
+.finance-heading h1 {
+  color: #101D2C;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.finance-subtitle {
+  color: #718397;
+  font-size: 13px;
+  margin: 0;
+}
+
+.finance-demo-label {
+  background: #E5F0FA;
+  color: #28649B;
+  border: 1px solid #D5E6F5;
+  border-radius: 20px;
+  padding: 8px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Grid containing the four main financial statistic cards. */
+.finance-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.finance-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 12px;
+  padding: 19px;
+  min-width: 0;
+  box-shadow: 0 3px 12px rgba(16, 29, 44, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.finance-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(16, 29, 44, 0.08);
+}
+
+.finance-stat-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 17px;
+}
+
+.finance-stat-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.revenue-icon {
+  color: #28649B;
+  background: #E5F0FA;
+}
+
+.expense-icon {
+  color: #C16B52;
+  background: #F9ECE8;
+}
+
+.savings-icon {
+  color: #16845E;
+  background: #E7F4ED;
+}
+
+.profit-icon {
+  color: #3478B8;
+  background: #EAF2FA;
+  font-size: 12px;
+}
+
+.finance-stat-label {
+  color: #718397;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.finance-stat-card h2 {
+  color: #101D2C;
+  font-size: 21px;
+  margin: 0 0 9px;
+  overflow-wrap: anywhere;
+}
+
+.finance-stat-card p {
+  color: #718397;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Shared section styling for financial details and records. */
+.finance-section {
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 12px;
+  padding: 21px;
+  box-shadow: 0 3px 12px rgba(16, 29, 44, 0.045);
+}
+
+.finance-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.finance-section-heading h2 {
+  color: #101D2C;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.finance-section-heading p {
+  color: #718397;
+  font-size: 12px;
+  margin: 0;
+}
+
+.finance-record-count {
+  background: #EAF0F5;
+  color: #718397;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Expense breakdown rows. */
+.finance-expense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.finance-expense-row,
+.finance-expense-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.finance-expense-row > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.finance-expense-row strong,
+.finance-expense-total strong {
+  color: #101D2C;
+  font-size: 13px;
+}
+
+.finance-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.campaign-dot {
+  background: #69A9E8;
+}
+
+.operations-dot {
+  background: #3478B8;
+}
+
+.finance-expense-total {
+  border-top: 1px solid #DCE3E9;
+  padding-top: 16px;
+  margin-top: 2px;
+  color: #101D2C;
+  font-weight: 700;
+}
+
+/* Net profit and ROI result cards. */
+.finance-results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.finance-result-card {
+  background: #101D2C;
+  border: 1px solid #1C3045;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(16, 29, 44, 0.10);
+}
+
+.finance-result-label {
+  color: #D1DFEC;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.finance-result-card h2 {
+  color: #FFFFFF;
+  font-size: 26px;
+  margin: 12px 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.finance-result-card p {
+  color: #B8C7D3;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* Financial records table. */
+.finance-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.finance-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  text-align: left;
+}
+
+.finance-table th {
+  background: #F0F5F9;
+  color: #718397;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 13px 12px;
+  white-space: nowrap;
+}
+
+.finance-table td {
+  color: #253746;
+  font-size: 12px;
+  padding: 15px 12px;
+  border-bottom: 1px solid #EAF0F5;
+  white-space: nowrap;
+}
+
+.finance-table tbody tr:hover {
+  background: #F5F9FC;
+}
+
+.finance-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.finance-record-title {
+  color: #101D2C !important;
+  font-weight: 600;
+}
+
+.finance-income {
+  color: #16845E !important;
+  font-weight: 700;
+}
+
+.finance-expense {
+  color: #C16B52 !important;
+  font-weight: 700;
+}
+
+.finance-type-badge {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 9px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.finance-type-badge.income {
+  background: #E7F4ED;
+  color: #16845E;
+}
+
+.finance-type-badge.expense {
+  background: #F9ECE8;
+  color: #B75E47;
+}
+
+.finance-footer-note {
+  color: #718397;
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Adjust the finance layout for tablet screens. */
+@media (max-width: 1100px) {
+  .finance-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Adjust the finance layout for mobile screens. */
+@media (max-width: 600px) {
+  .finance-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .finance-heading h1 {
+    font-size: 21px;
+  }
+
+  .finance-stats-grid,
+  .finance-results-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .finance-stat-card,
+  .finance-section {
+    padding: 16px;
+  }
+
+  .finance-result-card {
+    padding: 19px;
+  }
+}

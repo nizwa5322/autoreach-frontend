@@ -1,0 +1,427 @@
+
+/* =========================================
+   AUTOREACH LOGIN PAGE
+   Midnight Navy + Electric Blue Theme
+========================================= */
+
+/* Main login page layout */
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #EAF0F5;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   LEFT BRANDING PANEL
+========================================= */
+
+
+.login-brand-panel {
+  background: #101D2C;
+  color: #FFFFFF;
+  padding: 55px 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+
+/* Decorative background circles */
+.login-brand-panel::before,
+.login-brand-panel::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(105, 169, 232, 0.15);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.login-brand-panel::before {
+  width: 420px;
+  height: 420px;
+  right: -180px;
+  top: 12%;
+}
+
+.login-brand-panel::after {
+  width: 300px;
+  height: 300px;
+  right: -110px;
+  bottom: 8%;
+}
+
+/* AutoReach logo and brand name */
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.login-brand-mark {
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #3478B8, #69A9E8);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+  box-shadow: 0 5px 16px rgba(52, 120, 184, 0.3);
+}
+
+.login-brand span,
+.login-mobile-brand span {
+  color: #69A9E8;
+}
+
+.login-brand small {
+  display: block;
+  margin-top: 4px;
+  font-size: 9px;
+  letter-spacing: 2.2px;
+  color: #AAB8C5;
+  font-weight: 600;
+}
+
+/* Welcome message */
+.login-welcome {
+  max-width: 490px;
+  position: relative;
+  z-index: 1;
+}
+
+.login-eyebrow {
+  color: #69A9E8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.login-welcome h1 {
+  font-size: clamp(34px, 4vw, 50px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 0 0 23px;
+  color: #FFFFFF;
+}
+
+.login-welcome > p:last-child {
+  color: #C0CCD6;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 420px;
+}
+
+/* Copyright text */
+.login-footer {
+  color: #8291A2;
+  font-size: 12px;
+}
+
+/* =========================================
+   RIGHT LOGIN FORM PANEL
+========================================= */
+
+.login-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+  background: #EAF0F5;
+}
+
+/* Login form card */
+.login-form-card {
+  width: 100%;
+  max-width: 440px;
+  background: #FFFFFF;
+  padding: 45px 42px;
+  border-radius: 18px;
+  border: 1px solid #DCE3E9;
+  box-shadow: 0 16px 45px rgba(16, 29, 44, 0.08);
+  box-sizing: border-box;
+  animation: loginCardAppear 0.5s ease;
+}
+
+@keyframes loginCardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-form-card h2 {
+  color: #101D2C;
+  font-size: 28px;
+  letter-spacing: -0.7px;
+  margin: 0 0 11px;
+  font-weight: 800;
+}
+
+.login-description {
+  color: #718397;
+  font-size: 14px;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+/* Input labels */
+.login-form-card form > label,
+.login-password-heading label {
+  display: block;
+  color: #253746;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+/* Email and password inputs */
+.login-form-card form > input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  margin-bottom: 23px;
+  border: 1px solid #DCE3E9;
+  border-radius: 9px;
+  outline: none;
+  color: #253746;
+  font-size: 13px;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form-card form > input::placeholder {
+  color: #A1ADBA;
+}
+
+.login-form-card form > input:focus {
+  border-color: #3478B8;
+  box-shadow: 0 0 0 4px rgba(52, 120, 184, 0.11);
+}
+
+/* Password heading and show button */
+.login-password-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-text-button {
+  border: none;
+  background: transparent;
+  color: #3478B8;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 750;
+  margin-bottom: 9px;
+  padding: 4px;
+}
+
+.login-text-button:hover {
+  color: #28649B;
+  text-decoration: underline;
+}
+
+/* Remember me option */
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 27px;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #526273;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.remember-option input {
+  accent-color: #3478B8;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+
+.login-submit-button {
+  width: 100%;
+  height: 49px;
+  border: none;
+  border-radius: 9px;
+  background: #3478B8;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 13px rgba(52, 120, 184, 0.2);
+}
+
+.login-submit-button:hover {
+  background: #28649B;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 17px rgba(52, 120, 184, 0.28);
+}
+
+
+.login-submit-button:hover {
+  background: linear-gradient(110deg, #1D527F, #28649B);
+  transform: translateY(-1px);
+  box-shadow: 0 7px 17px rgba(52, 120, 184, 0.28);
+}
+
+.login-submit-button:active {
+  transform: translateY(0);
+}
+
+/* Security note */
+.login-security-note {
+  text-align: center;
+  color: #8291A2;
+  font-size: 11px;
+  margin-top: 27px;
+}
+
+/* Hide mobile logo on desktop */
+.login-mobile-brand {
+  display: none;
+}
+
+/* =========================================
+   TABLET AND MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 900px) {
+  .login-brand-panel {
+    padding: 45px 35px;
+  }
+
+  .login-form-panel {
+    padding: 30px;
+  }
+
+  .login-form-card {
+    padding: 38px 30px;
+  }
+}
+
+@media (max-width: 800px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-brand-panel {
+    display: none;
+  }
+
+  .login-form-panel {
+    min-height: 100vh;
+    padding: 25px 18px;
+    box-sizing: border-box;
+  }
+
+  .login-form-card {
+    max-width: 450px;
+    padding: 35px 28px;
+  }
+
+  .login-mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #101D2C;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 38px;
+  }
+
+  .login-mobile-brand .login-brand-mark {
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 420px) {
+  .login-form-card {
+    padding: 30px 22px;
+  }
+
+  .login-form-card h2 {
+    font-size: 24px;
+  }
+
+  .login-mobile-brand {
+    margin-bottom: 30px;
+  }
+}
+.login-main-logo {
+  display: block;
+  width: 330px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.login-mobile-logo {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.ai-brain-logo {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-brand-name {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.login-mobile-brand .ai-brain-logo {
+  width: 38px;
+  height: 38px;
+}
+
+/* Keep browser autofill consistent with AutoReach theme */
+.login-form-card input:-webkit-autofill,
+.login-form-card input:-webkit-autofill:hover,
+.login-form-card input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #253746;
+  box-shadow: 0 0 0 1000px #FFFFFF inset;
+  transition: background-color 5000s ease-in-out 0s;
+}

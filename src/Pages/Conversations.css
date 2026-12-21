@@ -1,0 +1,642 @@
+
+/* =====================================
+   CONVERSATIONS - MAIN PAGE
+===================================== */
+
+.conversation-inbox,
+.conversation-inbox * {
+  box-sizing: border-box;
+}
+
+.conversation-inbox {
+  width: 100%;
+  min-width: 0;
+}
+
+.conversation-inbox .page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.conversation-inbox .eyebrow {
+  color: #3478B8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 7px;
+}
+
+.conversation-inbox .page-subtitle {
+  color: #718397;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   STATISTICS
+===================================== */
+
+.discovery-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.discovery-stat-card {
+  min-width: 0;
+  padding: 19px;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 11px;
+  box-shadow: 0 3px 12px rgba(16, 29, 44, 0.04);
+  transition: 0.2s ease;
+}
+
+.discovery-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(16, 29, 44, 0.08);
+}
+
+.discovery-stat-card span {
+  display: block;
+  color: #718397;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.discovery-stat-card strong {
+  display: block;
+  color: #101D2C;
+  font-size: 26px;
+  margin-bottom: 7px;
+}
+
+.discovery-stat-card small {
+  color: #8291A2;
+  font-size: 11px;
+}
+
+/* =====================================
+   FEEDBACK MESSAGE
+===================================== */
+
+.discovery-message {
+  padding: 12px 15px;
+  margin-bottom: 18px;
+  color: #16835E;
+  background: #E5F5EF;
+  border: 1px solid #CDEBDD;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* =====================================
+   SHARED CONTENT CARD
+===================================== */
+
+.content-card {
+  min-width: 0;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(16, 29, 44, 0.04);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.section-heading h3 {
+  color: #101D2C;
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.section-heading p {
+  color: #718397;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.results-count {
+  padding: 7px 11px;
+  color: #3478B8;
+  background: #EEF5FA;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* =====================================
+   COMPOSE EMAIL FORM
+===================================== */
+
+.form-two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.full-field {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  color: #253746;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 13px;
+  color: #253746;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #3478B8;
+  box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.1);
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #A0ACB8;
+}
+
+.form-field textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.primary-button {
+  color: #FFFFFF;
+  background: #3478B8;
+  border: 1px solid #3478B8;
+}
+
+.primary-button:hover {
+  background: #28649B;
+  border-color: #28649B;
+}
+
+.secondary-button {
+  color: #526679;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+}
+
+.secondary-button:hover {
+  color: #3478B8;
+  background: #EEF5FA;
+  border-color: #B8D2E7;
+}
+
+/* =====================================
+   SEARCH AND FILTERS
+===================================== */
+
+.lead-filters {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.lead-filters select,
+.search-input {
+  min-width: 0;
+  padding: 10px 12px;
+  color: #253746;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+
+.lead-filters select {
+  min-width: 160px;
+  cursor: pointer;
+}
+
+.lead-search {
+  width: 260px;
+  max-width: 100%;
+}
+
+.lead-filters select:focus,
+.search-input:focus {
+  border-color: #3478B8;
+  box-shadow: 0 0 0 3px rgba(52, 120, 184, 0.08);
+}
+
+/* =====================================
+   CONVERSATION INBOX CARDS
+===================================== */
+
+.conversation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.conversation-card {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 17px 18px;
+  color: #253746;
+  background: #FFFFFF;
+  border: 1px solid #E1E8EF;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.conversation-card:hover {
+  background: #F7FAFD;
+  border-color: #B8D2E7;
+  box-shadow: 0 4px 13px rgba(16, 29, 44, 0.06);
+  transform: translateY(-1px);
+}
+
+.conversation-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.conversation-card-top > strong {
+  color: #101D2C;
+  font-size: 13px;
+}
+
+.conversation-company {
+  color: #718397;
+  font-size: 11px;
+  margin: 7px 0;
+}
+
+.conversation-subject {
+  color: #253746;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.conversation-date {
+  display: block;
+  color: #8291A2;
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+.empty-cell {
+  padding: 28px;
+  color: #8291A2;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* =====================================
+   CONVERSATION MODAL
+===================================== */
+
+.lead-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 23, 37, 0.58);
+}
+
+.lead-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #FFFFFF;
+  border: 1px solid #DCE3E9;
+  border-radius: 14px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.conversation-modal {
+  max-width: 700px;
+}
+
+.lead-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #E8EDF1;
+}
+
+.lead-modal-header h2 {
+  color: #101D2C;
+  font-size: 20px;
+  margin: 5px 0 7px;
+}
+
+.lead-modal-header p:not(.eyebrow) {
+  color: #718397;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.lead-modal-close {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  color: #718397;
+  background: #F0F3F6;
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.lead-modal-close:hover {
+  color: #101D2C;
+  background: #E1E8EF;
+}
+
+/* =====================================
+   CONTACT DETAILS
+===================================== */
+
+.conversation-contact-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.conversation-contact-details > div {
+  min-width: 0;
+  padding: 13px;
+  background: #F5F8FA;
+  border: 1px solid #E5EBF0;
+  border-radius: 8px;
+}
+
+.conversation-contact-details > div > span {
+  display: block;
+  color: #8291A2;
+  font-size: 10px;
+  margin-bottom: 7px;
+}
+
+.conversation-contact-details > div > strong {
+  display: block;
+  color: #253746;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   EMAIL SUBJECT
+===================================== */
+
+.conversation-subject-box {
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #EEF5FA;
+  border: 1px solid #D8E8F4;
+  border-radius: 9px;
+}
+
+.conversation-subject-box .eyebrow {
+  margin-bottom: 8px;
+}
+
+.conversation-subject-box strong {
+  color: #253746;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   MESSAGE HISTORY
+===================================== */
+
+.conversation-history {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.conversation-history h3 {
+  color: #101D2C;
+  font-size: 15px;
+  margin: 0 0 3px;
+}
+
+.conversation-message {
+  min-width: 0;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.outgoing-message {
+  background: #EEF5FA;
+  border: 1px solid #D8E8F4;
+}
+
+.incoming-message {
+  background: #F3F6F8;
+  border: 1px solid #E1E8EF;
+}
+
+.conversation-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.conversation-message-header strong {
+  color: #253746;
+  font-size: 12px;
+}
+
+.conversation-message-header span {
+  color: #8291A2;
+  font-size: 10px;
+}
+
+.conversation-message > p {
+  color: #526679;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   MODAL FOOTER
+===================================== */
+
+.lead-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 18px;
+  margin-top: 20px;
+  border-top: 1px solid #E8EDF1;
+}
+
+/* =====================================
+   INFORMATION NOTE
+===================================== */
+
+.info-note {
+  color: #8291A2;
+  font-size: 11px;
+  line-height: 1.7;
+  margin: 18px 0 0;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+  .discovery-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .form-two-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .full-field {
+    grid-column: auto;
+  }
+
+  .lead-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lead-search,
+  .lead-filters select {
+    width: 100%;
+  }
+
+  .conversation-contact-details {
+    grid-template-columns: 1fr;
+  }
+
+  .conversation-card-top {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .lead-modal {
+    padding: 18px;
+  }
+
+  .lead-modal-footer {
+    flex-direction: column;
+  }
+
+  .lead-modal-footer button {
+    width: 100%;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .discovery-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .conversation-message {
+    padding: 12px;
+  }
+}
